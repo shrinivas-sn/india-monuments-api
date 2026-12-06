@@ -25,6 +25,11 @@ export function buildLlmsTxt(siteUrl) {
     `- Full Agent Reference: ${siteUrl}/llms-full.txt`,
     `- Sitemap: ${siteUrl}/sitemap.xml`,
     '',
+    '## About',
+    `- About and contact: ${siteUrl}/about`,
+    `- Maintainer: ${IDENTITY.person.name} (${IDENTITY.person.url})`,
+    `- Source code: ${IDENTITY.project.repo}`,
+    '',
   ];
   return lines.join('\n');
 }

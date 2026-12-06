@@ -15,14 +15,75 @@
     "Coordinates for about 42% of monuments",
     "Visiting hours or ticket prices"
   ],
-  "stack": null,
-  "deploy": {
-    "portal_url": null,
-    "api_base_url": null,
-    "health_path": "/health",
-    "warmup_path": null
+  "stack": {
+    "runtime": "node22",
+    "backend": "express5",
+    "frontend": "react18-vite5",
+    "storage": "committed-json"
   },
-  "routes": [],
+  "deploy": {
+    "portal_url": "https://india-monuments-api.vercel.app",
+    "api_base_url": "https://india-monuments-api.vercel.app",
+    "health_path": "/health",
+    "warmup_path": "/health"
+  },
+  "routes": [
+    {
+      "path": "/",
+      "base": "portal",
+      "kind": "page"
+    },
+    {
+      "path": "/docs",
+      "base": "portal",
+      "kind": "page"
+    },
+    {
+      "path": "/playground",
+      "base": "portal",
+      "kind": "page"
+    },
+    {
+      "path": "/guides",
+      "base": "portal",
+      "kind": "page"
+    },
+    {
+      "path": "/status",
+      "base": "portal",
+      "kind": "page"
+    },
+    {
+      "path": "/about",
+      "base": "portal",
+      "kind": "page"
+    },
+    {
+      "path": "/v1/monuments?state=Karnataka&type=national&limit=10",
+      "base": "api",
+      "kind": "api"
+    },
+    {
+      "path": "/v1/monuments/nearby?lat=25.036447222&lon=84.393647222&km=5",
+      "base": "api",
+      "kind": "api"
+    },
+    {
+      "path": "/v1/monuments/S-BR-2",
+      "base": "api",
+      "kind": "api"
+    },
+    {
+      "path": "/v1/states",
+      "base": "api",
+      "kind": "api"
+    },
+    {
+      "path": "/health",
+      "base": "api",
+      "kind": "api"
+    }
+  ],
   "submission": {
     "terms": [],
     "targets": []

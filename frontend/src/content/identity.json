@@ -59,7 +59,7 @@
     "slug": "india-monuments",
     "name": "India Protected Monuments API",
     "repo": "https://github.com/shrinivas-sn/india-monuments-api",
-    "portal": "",
+    "portal": "https://india-monuments-api.vercel.app",
     "sourceName": "Wikidata (ASI Monument ID, property P1371)",
     "sourceUrl": "https://www.wikidata.org/wiki/Property:P1371",
     "sourceLicense": "CC0-1.0",

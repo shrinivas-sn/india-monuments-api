@@ -38,4 +38,62 @@ export const GUIDES = [
       },
     ],
   },
+  {
+    id: 'mapping-monuments-when-coordinates-are-missing',
+    shortTitle: 'Missing Coordinates',
+    title: 'Mapping Indian Monuments When Some Have No Coordinates',
+    date: '2026-12-06',
+    readTime: '3 min read',
+    summary: 'Use has_coordinates and the per-state counts on /v1/states to map monuments without hiding the ones that lack a location.',
+    sections: [
+      {
+        heading: 'Check coverage first',
+        paragraphs: [
+          'GET /v1/states gives total and with_coordinates for each state. Coverage varies a lot: most records in Madhya Pradesh have a location, while most in Karnataka do not. Show both numbers beside a map so that readers know what is missing.',
+        ],
+        code: 'curl -s "https://india-monuments-api.vercel.app/v1/states"',
+      },
+      {
+        heading: 'Split the list',
+        paragraphs: [
+          'has_coordinates=true returns the records you can plot. has_coordinates=false returns the rest, which you can show as a list by located_in. The nearby search only covers records with coordinates.',
+        ],
+        code: 'curl -s "https://india-monuments-api.vercel.app/v1/monuments?state=Karnataka&type=national&has_coordinates=false&limit=10"',
+      },
+    ],
+  },
+  {
+    id: 'linking-asi-monument-ids-to-wikidata-and-wikipedia',
+    shortTitle: 'Wikidata & Wikipedia Links',
+    title: 'Linking ASI Monument IDs to Wikidata, Wikipedia and Images',
+    date: '2026-12-06',
+    readTime: '3 min read',
+    summary: 'Each record carries its Wikidata id, and where they exist a Wikipedia link and a Wikimedia Commons image, ready to join with other data.',
+    sections: [
+      {
+        heading: 'From an ASI id to Wikidata',
+        paragraphs: [
+          'asi_id is the ASI Monument ID and qid is the Wikidata item. Use qid to join with any other dataset that stores Wikidata ids. wikipedia_url is null when there is no linked English article.',
+        ],
+        code: 'curl -s "https://india-monuments-api.vercel.app/v1/monuments/N-UP-A28"',
+        responseSnippet: {
+          success: true,
+          data: {
+            asi_id: 'N-UP-A28',
+            qid: 'Q9141',
+            name: 'Taj Mahal',
+            state: 'Uttar Pradesh',
+            wikipedia_url: 'https://en.wikipedia.org/wiki/Taj_Mahal',
+          },
+        },
+      },
+      {
+        heading: 'Using the images',
+        paragraphs: [
+          'image_url points to a file on Wikimedia Commons, and is null when the item has no image. The records are CC0, but each photo has its own licence. Open the file page on Commons and credit the author as it asks.',
+        ],
+        code: 'curl -s "https://india-monuments-api.vercel.app/v1/monuments?q=taj%20mahal&limit=5"',
+      },
+    ],
+  },
 ];

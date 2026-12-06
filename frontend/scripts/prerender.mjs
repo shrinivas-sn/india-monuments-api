@@ -50,7 +50,7 @@ function buildJsonLd(siteUrl, route, meta) {
     url: `${siteUrl}${route}`,
     documentation: `${siteUrl}/docs`,
     creator: PERSON_REF,
-    provider: { '@type': 'Organization', name: SITE_NAME },
+    provider: PERSON_REF,
   };
 }
 
