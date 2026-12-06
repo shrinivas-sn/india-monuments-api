@@ -29,3 +29,18 @@
 - **Required fields per record:** `wikidata_url`, `wikipedia_url` (when present), and `attribution`: `"Data: Wikidata (CC0), ASI Monument ID P1371. Not the official ASI list."`
 - **Portal pages (`CONVENTIONS.md`):** `/`, `/docs`, `/playground`, `/guides`, `/status`, `/about`, plus an interactive map on `/` using the MapLibre + OpenFreeMap pattern from `api-projects/projects/ev-charging-stations-api/` (plotting monuments with coordinates only).
 - **Owner sign-off:** Approved by owner on `2026-12-06` (`"Approve both Phase 3 and Phase 5 designs"`).
+
+## D-AUDIT — Production Readiness & Non-Fixture Spot-Checks (2026-12-06)
+
+- **Decision:** **`prod-audit-passed`**
+- **Automated Verification (`SITE_URL=https://india-monuments-api.vercel.app`):**
+  - `npm run verify` exited `0` (7 backend + ingest tests, SSR test, Vite client+SSR build with `maplibre-gl` code-split chunk + prerender of 7 routes + `404.html`, dist test, and `verify-seo` `0 errors, 0 warnings`).
+  - `real-data-gate.js` returned `PASS (0 finding(s))`.
+  - `manifest.js validate` exited `0`; `sync-identity.js --check` returned `OK 1 projects`.
+- **Non-Fixture Side-by-Side Spot-Checks vs Live Wikidata (`Special:EntityData/<QID>.json`, fetched 2026-12-06):**
+  1. `N-AP-1` (`Q15698570`): `Gooty Fort`, `protection_type: "national"`, `coordinates: { lat: 15.11358156, lon: 77.65030444 }` — exact match.
+  2. `S-MH-1` (`Q97142727`): `Kharda Fort`, `protection_type: "state"`, `coordinates: { lat: 18.633055555, lon: 75.474722222 }` — exact match.
+  3. `N-KA-B0` (`Q97440742`): `Basement of a Palace in Dannaika's enclosure`, `protection_type: "national"`, `coordinates: { lat: 15.31734734, lon: 76.46655002 }` — exact match.
+- **8-Dimension Prod-Bug-Auditor & Security/Slop Summary:**
+  - `/v1/monuments/nearby` registered before `/v1/monuments/:asiId`; strict regex + bounds validation on `lat` (`[-90, 90]`), `lon` (`[-180, 180]`), `km` (`[0.01, 50]`), `type`, `has_coordinates`, `limit`, and `offset`; XSS-escaped & URL-validated MapLibre popups (`MonumentMap.jsx`) dynamically imported client-side only; `HomePage` table aligned 1:1 with mapped items.
+  - Scorecard: Security **Pass**, Error Handling & Resilience **Pass**, Observability **Pass**, Test Coverage & CI **Pass**, Scalability / Performance **Pass**, Deployment Hygiene **Pass**, Data Integrity **Pass**, Docs / Operability **Pass** (`0` open confirmed/plausible findings).

@@ -6,3 +6,5 @@ build/
 .superpowers/
 .vercel
 data/raw/
+seo/
+frontend/dist-ssr/

@@ -1,0 +1,12 @@
+{
+  "summary": "Why the India Protected Monuments API exists: Wikidata ASI Monument ID (P1371) records as JSON, who built it, and how to report issues.",
+  "problem": "India's protected monuments with ASI Monument IDs (property P1371) are stored in Wikidata as linked RDF entities that require SPARQL queries and transitive P131 administrative traversal to resolve states and coordinates.",
+  "whyBuilt": "I built this API so developers, researchers, and cultural mapping tools can query national and state-protected monument records by state, district, ASI ID, or coordinates with one keyless REST request. This dataset is Wikidata's CC0 copy, not the official ASI notification list.",
+  "audiences": [
+    "Heritage researchers and cultural geography projects",
+    "Travel, tourism, and civic mapping developers",
+    "Students and open-data analysts working with Indian heritage sites"
+  ],
+  "howMade": "A weekly SPARQL ingest queries Wikidata property P1371 split by N- and S- prefixes, resolves state and union territory ancestry via P131, deduplicates shared ASI IDs by lowest QID, and commits normalized JSON.",
+  "updated": "2026-12-06"
+}
