@@ -22,10 +22,7 @@ function parseBinding(b) {
   const val = (k) => (b && b[k] && b[k].value ? String(b[k].value) : null);
   const qid = extractQid(val("item"));
   const asiId = val("asiId");
-  const imageUrl = val("image");
-  const instanceLabels = val("instanceOfLabels")
-    ? val("instanceOfLabels").split("|").map((s) => s.trim()).filter(Boolean)
-    : [];
+  const imageUrl = val("image") ? val("image").replace(/^http:/, "https:") : null;
 
   return {
     asi_id: asiId,
@@ -37,7 +34,6 @@ function parseBinding(b) {
     state_qid: extractQid(val("state")),
     state: val("stateLabel"),
     coordinates: parsePoint(val("coord")),
-    instance_of: instanceLabels,
     image_filename: imageUrl ? decodeURIComponent(imageUrl.split("/").pop().split("?")[0]) : null,
     image_url: imageUrl,
     wikidata_url: qid ? `https://www.wikidata.org/wiki/${qid}` : null,

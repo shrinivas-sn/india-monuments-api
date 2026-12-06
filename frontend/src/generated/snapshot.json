@@ -3,7 +3,7 @@
     "source": "Wikidata (ASI Monument ID, property P1371)",
     "attribution": "Data: Wikidata (CC0), ASI Monument ID P1371. Not the official ASI list.",
     "source_url": "https://www.wikidata.org/wiki/Property:P1371",
-    "fetched_at": "2026-12-06T04:30:33.046Z",
+    "fetched_at": "2026-12-06T16:53:19.416Z",
     "query_hash": "401c4e60eb9661b9",
     "counts": {
       "items": 7789,
@@ -304,9 +304,8 @@
         "lon": 84.393647222,
         "lat": 25.036447222
       },
-      "instance_of": [],
       "image_filename": "Eastern gate of the fort of Daud Khan at Daud Nagar in Aurangabad district in the state of Bihar, India 07.jpg",
-      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Eastern%20gate%20of%20the%20fort%20of%20Daud%20Khan%20at%20Daud%20Nagar%20in%20Aurangabad%20district%20in%20the%20state%20of%20Bihar%2C%20India%2007.jpg",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Eastern%20gate%20of%20the%20fort%20of%20Daud%20Khan%20at%20Daud%20Nagar%20in%20Aurangabad%20district%20in%20the%20state%20of%20Bihar%2C%20India%2007.jpg",
       "wikidata_url": "https://www.wikidata.org/wiki/Q97119158",
       "wikipedia_url": null,
       "attribution": "Data: Wikidata (CC0), ASI Monument ID P1371. Not the official ASI list."
@@ -324,9 +323,8 @@
         "lon": 77.65030444,
         "lat": 15.11358156
       },
-      "instance_of": [],
       "image_filename": "Gooty Fort.JPG",
-      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Gooty%20Fort.JPG",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gooty%20Fort.JPG",
       "wikidata_url": "https://www.wikidata.org/wiki/Q15698570",
       "wikipedia_url": "https://en.wikipedia.org/wiki/Gooty_Fort",
       "attribution": "Data: Wikidata (CC0), ASI Monument ID P1371. Not the official ASI list."
@@ -344,9 +342,8 @@
         "lon": 75.474722222,
         "lat": 18.633055555
       },
-      "instance_of": [],
       "image_filename": "Kharda Fort.jpg",
-      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Kharda%20Fort.jpg",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kharda%20Fort.jpg",
       "wikidata_url": "https://www.wikidata.org/wiki/Q97142727",
       "wikipedia_url": null,
       "attribution": "Data: Wikidata (CC0), ASI Monument ID P1371. Not the official ASI list."
@@ -364,9 +361,8 @@
         "lon": 77.268655485,
         "lat": 13.9440095
       },
-      "instance_of": [],
       "image_filename": "MadakasiraFort-Top-View.jpg",
-      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/MadakasiraFort-Top-View.jpg",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/MadakasiraFort-Top-View.jpg",
       "wikidata_url": "https://www.wikidata.org/wiki/Q17278417",
       "wikipedia_url": "https://en.wikipedia.org/wiki/Madakasira_Fort",
       "attribution": "Data: Wikidata (CC0), ASI Monument ID P1371. Not the official ASI list."
@@ -384,9 +380,8 @@
         "lon": 78.048621807,
         "lat": 15.833738346
       },
-      "instance_of": [],
       "image_filename": "Konda Reddy Fort (70000).jpg",
-      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Konda%20Reddy%20Fort%20%2870000%29.jpg",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Konda%20Reddy%20Fort%20%2870000%29.jpg",
       "wikidata_url": "https://www.wikidata.org/wiki/Q17986877",
       "wikipedia_url": "https://en.wikipedia.org/wiki/Konda_Reddy_Fort",
       "attribution": "Data: Wikidata (CC0), ASI Monument ID P1371. Not the official ASI list."
@@ -404,9 +399,8 @@
         "lon": 78.0466349,
         "lat": 15.8272666
       },
-      "instance_of": [],
       "image_filename": "Gole gummaj.jpg",
-      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Gole%20gummaj.jpg",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gole%20gummaj.jpg",
       "wikidata_url": "https://www.wikidata.org/wiki/Q17986872",
       "wikipedia_url": null,
       "attribution": "Data: Wikidata (CC0), ASI Monument ID P1371. Not the official ASI list."
@@ -424,7 +418,6 @@
         "lon": 78.279965484,
         "lat": 15.373768048
       },
-      "instance_of": [],
       "image_filename": null,
       "image_url": null,
       "wikidata_url": "https://www.wikidata.org/wiki/Q17986881",
@@ -444,7 +437,6 @@
         "lon": 77.471808355,
         "lat": 15.435018229
       },
-      "instance_of": [],
       "image_filename": null,
       "image_url": null,
       "wikidata_url": "https://www.wikidata.org/wiki/Q17986871",
@@ -464,7 +456,6 @@
         "lon": 78.751666666,
         "lat": 14.058333333
       },
-      "instance_of": [],
       "image_filename": null,
       "image_url": null,
       "wikidata_url": "https://www.wikidata.org/wiki/Q17986864",
@@ -484,9 +475,8 @@
         "lon": 78.139353056,
         "lat": 15.35121192
       },
-      "instance_of": [],
       "image_filename": "Yaganti caves.jpg",
-      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Yaganti%20caves.jpg",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Yaganti%20caves.jpg",
       "wikidata_url": "https://www.wikidata.org/wiki/Q17986887",
       "wikipedia_url": null,
       "attribution": "Data: Wikidata (CC0), ASI Monument ID P1371. Not the official ASI list."
@@ -504,9 +494,8 @@
         "lon": 78.1394,
         "lat": 15.3508
       },
-      "instance_of": [],
       "image_filename": "Yaganti Gopuram.JPG",
-      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Yaganti%20Gopuram.JPG",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Yaganti%20Gopuram.JPG",
       "wikidata_url": "https://www.wikidata.org/wiki/Q8046685",
       "wikipedia_url": "https://en.wikipedia.org/wiki/Yaganti_temple",
       "attribution": "Data: Wikidata (CC0), ASI Monument ID P1371. Not the official ASI list."
@@ -524,7 +513,6 @@
         "lon": 80.212232669,
         "lat": 15.583611597
       },
-      "instance_of": [],
       "image_filename": null,
       "image_url": null,
       "wikidata_url": "https://www.wikidata.org/wiki/Q18170998",
@@ -544,9 +532,8 @@
         "lon": 79.200722949,
         "lat": 15.089095579
       },
-      "instance_of": [],
       "image_filename": "7th to 8th century Bhairavakona rock cut cave temples, Ambavaram Nallamala Hills, Andhra Pradesh - 2.jpg",
-      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/7th%20to%208th%20century%20Bhairavakona%20rock%20cut%20cave%20temples%2C%20Ambavaram%20Nallamala%20Hills%2C%20Andhra%20Pradesh%20-%202.jpg",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/7th%20to%208th%20century%20Bhairavakona%20rock%20cut%20cave%20temples%2C%20Ambavaram%20Nallamala%20Hills%2C%20Andhra%20Pradesh%20-%202.jpg",
       "wikidata_url": "https://www.wikidata.org/wiki/Q18171028",
       "wikipedia_url": null,
       "attribution": "Data: Wikidata (CC0), ASI Monument ID P1371. Not the official ASI list."
@@ -564,9 +551,8 @@
         "lon": 80.292980144,
         "lat": 15.721175728
       },
-      "instance_of": [],
       "image_filename": "MOTUPALLI TEMPLE 01.jpg",
-      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/MOTUPALLI%20TEMPLE%2001.jpg",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/MOTUPALLI%20TEMPLE%2001.jpg",
       "wikidata_url": "https://www.wikidata.org/wiki/Q18171029",
       "wikipedia_url": null,
       "attribution": "Data: Wikidata (CC0), ASI Monument ID P1371. Not the official ASI list."
@@ -584,7 +570,6 @@
         "lon": 77.26720257,
         "lat": 13.93965685
       },
-      "instance_of": [],
       "image_filename": null,
       "image_url": null,
       "wikidata_url": "https://www.wikidata.org/wiki/Q17278418",
@@ -604,7 +589,6 @@
         "lon": 80.206876207,
         "lat": 15.680075988
       },
-      "instance_of": [],
       "image_filename": null,
       "image_url": null,
       "wikidata_url": "https://www.wikidata.org/wiki/Q18171030",
@@ -624,7 +608,6 @@
         "lon": 79.121874853,
         "lat": 15.479273235
       },
-      "instance_of": [],
       "image_filename": null,
       "image_url": null,
       "wikidata_url": "https://www.wikidata.org/wiki/Q18171031",
@@ -644,7 +627,6 @@
         "lon": 79.104710279,
         "lat": 15.500762216
       },
-      "instance_of": [],
       "image_filename": null,
       "image_url": null,
       "wikidata_url": "https://www.wikidata.org/wiki/Q18171033",
@@ -664,7 +646,6 @@
         "lon": 78.980237593,
         "lat": 15.403058768
       },
-      "instance_of": [],
       "image_filename": null,
       "image_url": null,
       "wikidata_url": "https://www.wikidata.org/wiki/Q18171035",
@@ -684,7 +665,6 @@
         "lon": 80.142099842,
         "lat": 14.637540749
       },
-      "instance_of": [],
       "image_filename": null,
       "image_url": null,
       "wikidata_url": "https://www.wikidata.org/wiki/Q17986934",
@@ -704,7 +684,6 @@
         "lon": 80.140979141,
         "lat": 14.639202618
       },
-      "instance_of": [],
       "image_filename": null,
       "image_url": null,
       "wikidata_url": "https://www.wikidata.org/wiki/Q18170372",
@@ -724,9 +703,8 @@
         "lon": 79.274980169,
         "lat": 14.865193172
       },
-      "instance_of": [],
       "image_filename": "Udayagiri Fort (16).jpg",
-      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Udayagiri%20Fort%20%2816%29.jpg",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Udayagiri%20Fort%20%2816%29.jpg",
       "wikidata_url": "https://www.wikidata.org/wiki/Q18170624",
       "wikipedia_url": null,
       "attribution": "Data: Wikidata (CC0), ASI Monument ID P1371. Not the official ASI list."
@@ -744,7 +722,6 @@
         "lon": 79.305590367,
         "lat": 14.872334838
       },
-      "instance_of": [],
       "image_filename": null,
       "image_url": null,
       "wikidata_url": "https://www.wikidata.org/wiki/Q18170731",
@@ -764,9 +741,8 @@
         "lon": 79.297857,
         "lat": 14.878847
       },
-      "instance_of": [],
       "image_filename": "Sri Ranganathaswamy Temple, Galigopuram, Nellore (7).jpg",
-      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Sri%20Ranganathaswamy%20Temple%2C%20Galigopuram%2C%20Nellore%20%287%29.jpg",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sri%20Ranganathaswamy%20Temple%2C%20Galigopuram%2C%20Nellore%20%287%29.jpg",
       "wikidata_url": "https://www.wikidata.org/wiki/Q7586229",
       "wikipedia_url": null,
       "attribution": "Data: Wikidata (CC0), ASI Monument ID P1371. Not the official ASI list."
@@ -784,7 +760,6 @@
         "lon": 84.110753257,
         "lat": 18.330625156
       },
-      "instance_of": [],
       "image_filename": null,
       "image_url": null,
       "wikidata_url": "https://www.wikidata.org/wiki/Q18171037",
@@ -804,7 +779,6 @@
         "lon": 77.595385091,
         "lat": 14.078754964
       },
-      "instance_of": [],
       "image_filename": null,
       "image_url": null,
       "wikidata_url": "https://www.wikidata.org/wiki/Q17280936",
@@ -824,9 +798,8 @@
         "lon": 83.964777777,
         "lat": 18.591583333
       },
-      "instance_of": [],
       "image_filename": "Sri Somesvara temple.jpg",
-      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Sri%20Somesvara%20temple.jpg",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sri%20Somesvara%20temple.jpg",
       "wikidata_url": "https://www.wikidata.org/wiki/Q18171038",
       "wikipedia_url": null,
       "attribution": "Data: Wikidata (CC0), ASI Monument ID P1371. Not the official ASI list."
@@ -844,9 +817,8 @@
         "lon": 83.964421461,
         "lat": 18.594197213
       },
-      "instance_of": [],
       "image_filename": "Mukhalingeshwara temple , srimukhalingam srikakulam.jpg",
-      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Mukhalingeshwara%20temple%20%2C%20srimukhalingam%20srikakulam.jpg",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mukhalingeshwara%20temple%20%2C%20srimukhalingam%20srikakulam.jpg",
       "wikidata_url": "https://www.wikidata.org/wiki/Q18171041",
       "wikipedia_url": null,
       "attribution": "Data: Wikidata (CC0), ASI Monument ID P1371. Not the official ASI list."
@@ -864,9 +836,8 @@
         "lon": 84.044914805,
         "lat": 18.333730366
       },
-      "instance_of": [],
       "image_filename": "Salihundam Historic Buddhist Remains 4 by GPuvvada 2010.jpg",
-      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Salihundam%20Historic%20Buddhist%20Remains%204%20by%20GPuvvada%202010.jpg",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Salihundam%20Historic%20Buddhist%20Remains%204%20by%20GPuvvada%202010.jpg",
       "wikidata_url": "https://www.wikidata.org/wiki/Q18171046",
       "wikipedia_url": null,
       "attribution": "Data: Wikidata (CC0), ASI Monument ID P1371. Not the official ASI list."
@@ -884,9 +855,8 @@
         "lon": 84.043518019,
         "lat": 18.334014612
       },
-      "instance_of": [],
       "image_filename": "Salihundam Historic Buddhist Remains 6 by GPuvvada 2010.jpg",
-      "image_url": "http://commons.wikimedia.org/wiki/Special:FilePath/Salihundam%20Historic%20Buddhist%20Remains%206%20by%20GPuvvada%202010.jpg",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Salihundam%20Historic%20Buddhist%20Remains%206%20by%20GPuvvada%202010.jpg",
       "wikidata_url": "https://www.wikidata.org/wiki/Q18171049",
       "wikipedia_url": null,
       "attribution": "Data: Wikidata (CC0), ASI Monument ID P1371. Not the official ASI list."

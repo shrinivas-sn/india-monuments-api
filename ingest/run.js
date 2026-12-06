@@ -26,7 +26,7 @@ function httpsGetJson(url, headers, timeoutMs = 45000) {
   });
 }
 
-async function fetchSparql(query, retries = 3, gapMs = 30000) {
+async function fetchSparql(query, retries = 6, gapMs = 45000) {
   const url = `${SPARQL_ENDPOINT}?${new URLSearchParams({ format: "json", query })}`;
   for (let attempt = 1; attempt <= retries; attempt += 1) {
     try {
@@ -58,7 +58,7 @@ function prefixBaseQuery(prefixChar) {
     ?article schema:about ?item ;
              schema:isPartOf <https://en.wikipedia.org/> .
   }
-  SERVICE wikibase:label { bd:serviceParam wikibase:language "en" . }
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "en,mul,hi" . }
 }`;
 }
 
@@ -72,9 +72,9 @@ async function fetchLocationStates(locatedInQids) {
   ?loc wdt:P131* ?state .
   VALUES ?st { wd:Q12443800 wd:Q131541 wd:Q467745 }
   ?state wdt:P31 ?st .
-  SERVICE wikibase:label { bd:serviceParam wikibase:language "en" . }
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "en,mul,hi" . }
 }`;
-    const res = await fetchSparql(q, 3, 30000);
+    const res = await fetchSparql(q);
     for (const b of res.results.bindings) {
       const locQid = b.loc.value.split("/").pop();
       if (!stateByLoc.has(locQid)) {
@@ -179,8 +179,8 @@ function buildDatasets(bindings, stateMap = new Map(), queryText = "", fetchedAt
 async function run({ dryRun = false, outDir = DATA_DIR } = {}) {
   const queryPath = path.join(__dirname, "query.sparql");
   const queryText = fs.existsSync(queryPath) ? fs.readFileSync(queryPath, "utf8") : "";
-  const nRes = await fetchSparql(prefixBaseQuery("N"), 3, 30000);
-  const sRes = await fetchSparql(prefixBaseQuery("S"), 3, 30000);
+  const nRes = await fetchSparql(prefixBaseQuery("N"));
+  const sRes = await fetchSparql(prefixBaseQuery("S"));
   const rawBindings = [...nRes.results.bindings, ...sRes.results.bindings];
 
   const locQids = [...new Set(rawBindings.map((b) => parseBinding(b).located_in_qid).filter(Boolean))];

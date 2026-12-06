@@ -60,6 +60,7 @@ function createApp(options = {}) {
         source: SOURCE_NAME,
         source_url: SOURCE_URL,
         attribution: ATTRIBUTION,
+        latest_fetched_at: service.getMeta().fetched_at,
         ...extraMeta,
       },
     });

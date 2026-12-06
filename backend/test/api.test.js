@@ -3,8 +3,12 @@
 const test = require('node:test');
 const assert = require('node:assert/strict');
 const http = require('node:http');
+const fs = require('node:fs');
+const path = require('node:path');
 const { createApp } = require('../src/app');
 const { ATTRIBUTION } = require('../src/monuments-service');
+
+const readData = (name) => JSON.parse(fs.readFileSync(path.join(__dirname, '..', '..', 'data', name), 'utf8'));
 
 function listen(app) {
   return new Promise((resolve) => {
@@ -53,7 +57,8 @@ test('filtering, nearby haversine search, states list, health, and CORS *', asyn
     const health = await getJson(url, '/health');
     assert.equal(health.status, 200);
     assert.equal(health.headers.get('access-control-allow-origin'), '*');
-    assert.equal(health.body.data.counts.items, 7789);
+    assert.equal(health.body.meta.latest_fetched_at, readData('meta.json').fetched_at);
+    assert.equal(health.body.data.counts.items, readData('monuments.json').length);
 
     const filtered = await getJson(url, '/v1/monuments?state=Karnataka&type=national&has_coordinates=true&limit=10');
     assert.equal(filtered.status, 200);
@@ -68,7 +73,7 @@ test('filtering, nearby haversine search, states list, health, and CORS *', asyn
 
     const states = await getJson(url, '/v1/states');
     assert.equal(states.status, 200);
-    assert.equal(states.body.data.length, 34);
+    assert.equal(states.body.data.length, readData('states.json').length);
     assert.ok(states.body.data.some((s) => s.state === 'Karnataka' && s.national > 0));
   } finally {
     await new Promise((r) => server.close(r));
