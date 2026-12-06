@@ -43,32 +43,18 @@ export default function Layout({ children }) {
 
       <footer className="site-footer">
         <div className="container footer-grid">
-          <div>
-            <p className="footer-nav-heading">{SITE_NAME}</p>
+          <div className="footer-meta">
+            <p className="footer-builder">
+              Built and maintained by <a href={identity.person.url}>{identity.person.name}</a>
+            </p>
             <p>{ATTRIBUTION}</p>
-            <p>
-              Built by{' '}
-              <a href={identity.person.url} target="_blank" rel="noopener noreferrer">
-                {identity.person.name}
-              </a>{' '}
-              · <NavLink to="/about#contact">About &amp; Contact</NavLink>
-            </p>
-            <p className="mono">
-              Keyless REST · CORS * · 100 req / 15 min / IP ·{' '}
-              <a href="/openapi.json">openapi.json</a> · <a href="/llms.txt">llms.txt</a>
-            </p>
           </div>
-
-          <div>
-            <p className="footer-nav-heading">Navigation</p>
-            <ul className="footer-nav-list">
-              {NAV_LINKS.map((item) => (
-                <li key={item.to}>
-                  <NavLink to={item.to}>{item.label}</NavLink>
-                </li>
-              ))}
-            </ul>
-          </div>
+          <nav className="footer-nav" aria-label="Footer navigation">
+            <NavLink to="/about">About &amp; contact</NavLink>
+            <a href={identity.project.repo} target="_blank" rel="noopener noreferrer">
+              Source on GitHub
+            </a>
+          </nav>
         </div>
       </footer>
     </div>

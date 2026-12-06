@@ -7,6 +7,7 @@ import { ATTRIBUTION, SITE_NAME } from '../src/content/site.js';
 
 const CONTENT_DIR = join(dirname(fileURLToPath(import.meta.url)), '..', 'src', 'content');
 const IDENTITY = JSON.parse(readFileSync(join(CONTENT_DIR, 'identity.json'), 'utf8'));
+const MANIFEST = JSON.parse(readFileSync(join(CONTENT_DIR, '..', '..', '..', 'api.json'), 'utf8'));
 
 export function buildLlmsTxt(siteUrl) {
   const lines = [
@@ -19,6 +20,9 @@ export function buildLlmsTxt(siteUrl) {
     '',
     '## Endpoints',
     ...API_ENDPOINTS.map((ep) => `- \`${ep.method} ${ep.path}\` — ${ep.summary}`),
+    '',
+    '## Example requests',
+    ...MANIFEST.routes.filter((r) => r.kind === 'api').map((r) => `- ${siteUrl}${r.path}`),
     '',
     '## Machine-Readable Specs',
     `- OpenAPI 3.1: ${siteUrl}/openapi.json`,

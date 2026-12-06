@@ -583,36 +583,43 @@ table.data-table th {
 .site-footer {
   background: var(--surface);
   border-top: 1px solid var(--border);
-  padding: 24px 0;
+  padding: 16px 0;
   font-size: 0.88rem;
   color: var(--ink-muted);
 }
 
 .footer-grid {
-  display: grid;
-  grid-template-columns: 2fr 1fr;
-  gap: 20px;
-}
-
-.footer-nav-heading {
-  font-weight: 700;
-  color: var(--ink);
-  margin: 0 0 8px;
-}
-
-.footer-nav-list {
-  list-style: none;
-  margin: 0;
-  padding: 0;
   display: flex;
-  flex-direction: column;
-  gap: 2px;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 4px 32px;
 }
 
-.footer-nav-list a {
-  display: inline-flex;
-  align-items: center;
-  min-height: 44px;
+.footer-meta {
+  flex: 1 1 320px;
+  min-width: 0;
+  max-width: 80ch;
+}
+
+.footer-meta p {
+  margin: 0 0 4px;
+  line-height: 1.5;
+}
+
+.footer-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 20px;
+}
+
+.footer-nav a {
+  padding: 6px 0;
+}
+
+.footer-builder {
+  font-weight: 600;
+  color: var(--ink);
 }
 
 .split-grid {
@@ -639,7 +646,6 @@ table.data-table th {
 
 @media (max-width: 720px) {
   .metric-grid,
-  .footer-grid,
   .split-grid {
     grid-template-columns: 1fr;
   }
