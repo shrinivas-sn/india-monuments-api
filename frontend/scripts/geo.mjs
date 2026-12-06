@@ -1,6 +1,7 @@
 import { readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { COUNTS } from '../src/generated/counts.js';
 import { API_ENDPOINTS } from '../src/content/apiReference.js';
 import { ATTRIBUTION, SITE_NAME } from '../src/content/site.js';
 
@@ -11,7 +12,7 @@ export function buildLlmsTxt(siteUrl) {
   const lines = [
     `# ${SITE_NAME}`,
     '',
-    `> Keyless JSON REST API indexing 7,789 Wikidata ASI Monument ID (P1371) records across India.`,
+    `> Keyless JSON REST API indexing ${COUNTS.items} Wikidata ASI Monument ID (P1371) records across India.`,
     '',
     `Base URL: ${siteUrl}`,
     `Attribution: ${ATTRIBUTION}`,
@@ -64,7 +65,11 @@ export function buildOpenApiSpec(siteUrl) {
             },
           },
           ...(hasParams ? { 400: { description: 'Validation error (`INVALID_PARAM` / `MISSING_PARAM`)' } } : {}),
-          ...(hasLookup ? { 404: { description: 'Monument ASI ID not found (`NOT_FOUND`)' } } : {}),
+          ...(hasLookup
+            ? { 404: { description: 'Monument ASI ID not found (`NOT_FOUND`)' } }
+            : hasParams
+              ? { 404: { description: 'Unknown filter value (`UNKNOWN_*`), with the valid values' } }
+              : {}),
           ...(isV1 ? { 429: { description: 'Rate limit exceeded (`RATE_LIMITED`: 100 req / 15 min / IP)' } } : {}),
         },
       },

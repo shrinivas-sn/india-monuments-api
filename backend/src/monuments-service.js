@@ -88,6 +88,13 @@ function parseFloatParam(raw, name, minVal, maxVal, { required = false, defaultV
   return n;
 }
 
+/** CONVENTIONS: an unknown enum-like value is a 404 that lists the valid values. */
+function unknownValue(name, value, valid) {
+  return new ApiError(404, `UNKNOWN_${name.toUpperCase()}`, `Unknown ${name} '${String(value).slice(0, 64)}'. Valid values: ${valid.join(', ')}.`, {
+    valid_values: valid,
+  });
+}
+
 function parseTypeParam(raw) {
   if (raw === undefined || raw === '') return undefined;
   if (typeof raw !== 'string') {
@@ -96,9 +103,7 @@ function parseTypeParam(raw) {
   const low = raw.trim().toLowerCase();
   if (!low) return undefined;
   if (!VALID_TYPES.has(low)) {
-    throw new ApiError(400, 'INVALID_PARAM', `Invalid protection type '${low.slice(0, 24)}'. Valid values: national, state.`, {
-      valid_values: ['national', 'state'],
-    });
+    throw unknownValue('type', low, ['national', 'state']);
   }
   return low;
 }
@@ -160,6 +165,8 @@ function createMonumentsService({ dataDir = DEFAULT_DATA_DIR } = {}) {
 
     const stateFold = state ? normFold(state) : null;
     const districtFold = district ? normFold(district) : null;
+    const stateNames = states.map((s) => s.state);
+    if (stateFold && !stateNames.some((s) => normFold(s).includes(stateFold))) throw unknownValue('state', state, stateNames);
     const qFold = q ? normFold(q) : null;
 
     const matched = [];

@@ -1,8 +1,9 @@
+import { COUNTS } from '../generated/counts.js';
 export const API_ENDPOINTS = [
   {
     method: 'GET',
     path: '/v1/monuments',
-    summary: 'Search and filter 7,789 Wikidata ASI Monument ID (P1371) records.',
+    summary: `Search and filter ${COUNTS.items} Wikidata ASI Monument ID (P1371) records.`,
     query: 'state, district, type (national|state), q, has_coordinates (true|false), limit (default 20, max 100), offset',
     example: '/v1/monuments?state=Karnataka&type=national&limit=10',
     parameters: [

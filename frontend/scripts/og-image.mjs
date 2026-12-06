@@ -70,7 +70,7 @@ const html = `<!doctype html>
     <div>
       <span class="tag">KEYLESS REST API · WIKIDATA P1371 (CC0)</span>
       <h1>India Protected Monuments API</h1>
-      <p>7,789 Monuments · 34 States &amp; UTs · National &amp; State Protection · Nearby Geo</p>
+      <p>7,700+ Monuments · States &amp; UTs · National &amp; State Protection · Nearby Geo</p>
     </div>
     <div class="footer">
       <span>GET /v1/monuments · /v1/monuments/nearby · /v1/states</span>

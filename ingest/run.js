@@ -136,7 +136,19 @@ function buildDatasets(bindings, stateMap = new Map(), queryText = "", fetchedAt
     }
   }
 
+  // Wikidata returns rows in no fixed order; sort so an unchanged refresh writes the same file.
+  for (const d of duplicates) {
+    const kept = byAsi.get(d.asi_id).qid;
+    if (d.dropped_qid === kept) d.dropped_qid = d.kept_qid;
+    d.kept_qid = kept;
+  }
+  duplicates.sort((a, b) => a.asi_id.localeCompare(b.asi_id) || qidNum(a.dropped_qid) - qidNum(b.dropped_qid));
+
   const items = [...byAsi.values()].sort((a, b) => a.asi_id.localeCompare(b.asi_id));
+  for (const it of items) {
+    // No label in any language: say so instead of showing a Wikidata id as the name.
+    if (/^Q\d+$/.test(it.name || "")) it.name = `Unnamed site (${it.asi_id})`;
+  }
   const stateBuckets = new Map();
   for (const it of items) {
     const key = it.state || "Unspecified";
@@ -176,6 +188,14 @@ function buildDatasets(bindings, stateMap = new Map(), queryText = "", fetchedAt
   };
 }
 
+/** True when every data file already holds this content, so a refresh with no news leaves no commit. */
+function isUnchanged(outDir, files) {
+  return Object.entries(files).every(([name, text]) => {
+    const p = path.join(outDir, name);
+    return fs.existsSync(p) && fs.readFileSync(p, "utf8").replaceAll("\r\n", "\n") === text;
+  });
+}
+
 async function run({ dryRun = false, outDir = DATA_DIR } = {}) {
   const queryPath = path.join(__dirname, "query.sparql");
   const queryText = fs.existsSync(queryPath) ? fs.readFileSync(queryPath, "utf8") : "";
@@ -199,9 +219,15 @@ async function run({ dryRun = false, outDir = DATA_DIR } = {}) {
   }
 
   fs.mkdirSync(outDir, { recursive: true });
-  fs.writeFileSync(path.join(outDir, "monuments.json"), `${JSON.stringify(next.items)}\n`);
-  fs.writeFileSync(path.join(outDir, "states.json"), `${JSON.stringify(next.states, null, 2)}\n`);
-  fs.writeFileSync(path.join(outDir, "duplicates.json"), `${JSON.stringify(next.duplicates, null, 2)}\n`);
+  const files = {
+    "monuments.json": `${JSON.stringify(next.items)}\n`,
+    "states.json": `${JSON.stringify(next.states, null, 2)}\n`,
+    "duplicates.json": `${JSON.stringify(next.duplicates, null, 2)}\n`,
+  };
+  if (fs.existsSync(metaPath) && isUnchanged(outDir, files)) {
+    next.meta.fetched_at = JSON.parse(fs.readFileSync(metaPath, "utf8")).fetched_at;
+  }
+  for (const [name, text] of Object.entries(files)) fs.writeFileSync(path.join(outDir, name), text);
   fs.writeFileSync(metaPath, `${JSON.stringify(next.meta, null, 2)}\n`);
   return next;
 }
@@ -214,4 +240,4 @@ if (require.main === module) {
   });
 }
 
-module.exports = { run, buildDatasets, assertCountWithinDropLimit, fetchSparql, prefixBaseQuery, fetchLocationStates };
+module.exports = { run, isUnchanged, buildDatasets, assertCountWithinDropLimit, fetchSparql, prefixBaseQuery, fetchLocationStates };

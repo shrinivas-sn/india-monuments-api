@@ -45,6 +45,18 @@ test('known-truth monuments: S-BR-2, N-AP-1, and S-MH-1', async () => {
     assert.equal(mh1.status, 200);
     assert.equal(mh1.body.data.name, 'Kharda Fort');
     assert.equal(mh1.body.data.state, 'Maharashtra');
+
+    for (const [id, name, state] of [
+      ['N-UP-A28', 'Taj Mahal', 'Uttar Pradesh'],
+      ['N-OR-78', 'Konark Sun Temple', 'Odisha'],
+      ['N-KA-D142', 'Gol Gumbaz', 'Karnataka'],
+      ['N-TG-1', 'Charminar', 'Telangana'],
+    ]) {
+      const { data } = (await getJson(url, `/v1/monuments/${id}`)).body;
+      assert.equal(data.name, name);
+      assert.equal(data.state, state);
+      assert.equal(data.protection_type, 'national');
+    }
   } finally {
     await new Promise((r) => server.close(r));
   }
@@ -85,7 +97,6 @@ test('validation returns 400 on bad params/km/coords, 404 on unknown ASI ID, and
   const { server, url } = await listen(app);
   try {
     for (const bad of [
-      '/v1/monuments?type=local',
       '/v1/monuments?has_coordinates=yes',
       '/v1/monuments?limit=101',
       '/v1/monuments?limit=0',
@@ -100,6 +111,16 @@ test('validation returns 400 on bad params/km/coords, 404 on unknown ASI ID, and
       const res = await getJson(url, bad);
       assert.equal(res.status, 400, bad);
       assert.equal(res.body.success, false);
+    }
+
+    for (const [path404, code] of [
+      ['/v1/monuments?type=local', 'UNKNOWN_TYPE'],
+      ['/v1/monuments?state=Atlantis', 'UNKNOWN_STATE'],
+    ]) {
+      const res = await getJson(url, path404);
+      assert.equal(res.status, 404, path404);
+      assert.equal(res.body.error.code, code);
+      assert.match(res.body.error.message, /Valid values: /);
     }
 
     const notFound = await getJson(url, '/v1/monuments/S-XX-99999');

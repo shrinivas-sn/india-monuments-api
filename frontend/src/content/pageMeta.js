@@ -1,10 +1,11 @@
+import { COUNTS } from '../generated/counts.js';
 import { GUIDES } from './guidesData.js';
 
 export const PAGE_META = {
   home: {
     title: 'India Protected Monuments API | Wikidata ASI P1371',
     description:
-      'Keyless REST API indexing 7,789 Wikidata ASI Monument ID (P1371) records across India by state, district, protection type, and coordinates.',
+      `Keyless REST API indexing ${COUNTS.items} Wikidata ASI Monument ID (P1371) records across India by state, district, protection type, and coordinates.`,
   },
   docs: {
     title: 'API Docs | India Protected Monuments API',

@@ -1,23 +1,8 @@
 [
   {
-    "asi_id": "N-WB-63",
-    "kept_qid": "Q4751442",
-    "dropped_qid": "Q5648088"
-  },
-  {
-    "asi_id": "N-TN-C51",
-    "kept_qid": "Q4901753",
-    "dropped_qid": "Q7915405"
-  },
-  {
-    "asi_id": "N-GJ-136",
-    "kept_qid": "Q18110322",
-    "dropped_qid": "Q60746853"
-  },
-  {
-    "asi_id": "N-CT-19",
-    "kept_qid": "Q19633102",
-    "dropped_qid": "Q19677255"
+    "asi_id": "N-AP-121",
+    "kept_qid": "Q110348189",
+    "dropped_qid": "Q139695346"
   },
   {
     "asi_id": "N-AP-51",
@@ -25,44 +10,69 @@
     "dropped_qid": "Q25568667"
   },
   {
+    "asi_id": "N-AP-76",
+    "kept_qid": "Q17350596",
+    "dropped_qid": "Q139679687"
+  },
+  {
+    "asi_id": "N-AP-78",
+    "kept_qid": "Q17350664",
+    "dropped_qid": "Q139679763"
+  },
+  {
+    "asi_id": "N-AP-79",
+    "kept_qid": "Q17350708",
+    "dropped_qid": "Q139679456"
+  },
+  {
+    "asi_id": "N-AP-81",
+    "kept_qid": "Q17351059",
+    "dropped_qid": "Q139691231"
+  },
+  {
+    "asi_id": "N-AP-88",
+    "kept_qid": "Q17986832",
+    "dropped_qid": "Q139691327"
+  },
+  {
+    "asi_id": "N-CT-19",
+    "kept_qid": "Q19633102",
+    "dropped_qid": "Q19677255"
+  },
+  {
+    "asi_id": "N-DL-107",
+    "kept_qid": "Q41515624",
+    "dropped_qid": "Q138464000"
+  },
+  {
+    "asi_id": "N-DL-111",
+    "kept_qid": "Q41652699",
+    "dropped_qid": "Q138464038"
+  },
+  {
+    "asi_id": "N-DL-136",
+    "kept_qid": "Q41652405",
+    "dropped_qid": "Q138479159"
+  },
+  {
+    "asi_id": "N-GJ-136",
+    "kept_qid": "Q18110322",
+    "dropped_qid": "Q60746853"
+  },
+  {
     "asi_id": "N-JK-31",
     "kept_qid": "Q2090440",
     "dropped_qid": "Q59657901"
   },
   {
-    "asi_id": "N-TN-C49",
-    "kept_qid": "Q1753664",
-    "dropped_qid": "Q65998810"
+    "asi_id": "N-KA-D233",
+    "kept_qid": "Q97440583",
+    "dropped_qid": "Q115468802"
   },
   {
     "asi_id": "N-MH-N3",
     "kept_qid": "Q4701516",
     "dropped_qid": "Q97147776"
-  },
-  {
-    "asi_id": "N-TN-C53",
-    "kept_qid": "Q97479647",
-    "dropped_qid": "Q97479658"
-  },
-  {
-    "asi_id": "N-TN-C52",
-    "kept_qid": "Q5269312",
-    "dropped_qid": "Q97479657"
-  },
-  {
-    "asi_id": "N-TN-C56",
-    "kept_qid": "Q5305938",
-    "dropped_qid": "Q97479660"
-  },
-  {
-    "asi_id": "N-TN-C242",
-    "kept_qid": "Q31368570",
-    "dropped_qid": "Q97479683"
-  },
-  {
-    "asi_id": "N-TN-C22",
-    "kept_qid": "Q97479791",
-    "dropped_qid": "Q97481101"
   },
   {
     "asi_id": "N-TN-C111",
@@ -105,16 +115,6 @@
     "dropped_qid": "Q97480560"
   },
   {
-    "asi_id": "N-TN-C183",
-    "kept_qid": "Q15193894",
-    "dropped_qid": "Q97481043"
-  },
-  {
-    "asi_id": "N-TN-C184",
-    "kept_qid": "Q471838",
-    "dropped_qid": "Q97481044"
-  },
-  {
     "asi_id": "N-TN-C17",
     "kept_qid": "Q5091549",
     "dropped_qid": "Q97481099"
@@ -135,9 +135,34 @@
     "dropped_qid": "Q97481122"
   },
   {
+    "asi_id": "N-TN-C183",
+    "kept_qid": "Q15193894",
+    "dropped_qid": "Q97481043"
+  },
+  {
+    "asi_id": "N-TN-C184",
+    "kept_qid": "Q471838",
+    "dropped_qid": "Q97481044"
+  },
+  {
     "asi_id": "N-TN-C202",
     "kept_qid": "Q97481235",
     "dropped_qid": "Q97481240"
+  },
+  {
+    "asi_id": "N-TN-C214",
+    "kept_qid": "Q97481267",
+    "dropped_qid": "Q138048233"
+  },
+  {
+    "asi_id": "N-TN-C216",
+    "kept_qid": "Q97481251",
+    "dropped_qid": "Q138048249"
+  },
+  {
+    "asi_id": "N-TN-C22",
+    "kept_qid": "Q97479791",
+    "dropped_qid": "Q97481101"
   },
   {
     "asi_id": "N-TN-C220",
@@ -175,129 +200,14 @@
     "dropped_qid": "Q97481492"
   },
   {
-    "asi_id": "N-TN-T8",
-    "kept_qid": "Q97479638",
-    "dropped_qid": "Q97481571"
+    "asi_id": "N-TN-C242",
+    "kept_qid": "Q31368570",
+    "dropped_qid": "Q97479683"
   },
   {
-    "asi_id": "N-UP-L293",
-    "kept_qid": "Q1550186",
-    "dropped_qid": "Q97705560"
-  },
-  {
-    "asi_id": "N-UT-20",
-    "kept_qid": "Q56394675",
-    "dropped_qid": "Q97923250"
-  },
-  {
-    "asi_id": "N-KA-D233",
-    "kept_qid": "Q97440583",
-    "dropped_qid": "Q115468802"
-  },
-  {
-    "asi_id": "N-TN-C214",
-    "kept_qid": "Q97481267",
-    "dropped_qid": "Q138048233"
-  },
-  {
-    "asi_id": "N-TN-C216",
-    "kept_qid": "Q97481251",
-    "dropped_qid": "Q138048249"
-  },
-  {
-    "asi_id": "N-TN-T135",
-    "kept_qid": "Q97481041",
-    "dropped_qid": "Q138264388"
-  },
-  {
-    "asi_id": "N-DL-107",
-    "kept_qid": "Q41515624",
-    "dropped_qid": "Q138464000"
-  },
-  {
-    "asi_id": "N-DL-111",
-    "kept_qid": "Q41652699",
-    "dropped_qid": "Q138464038"
-  },
-  {
-    "asi_id": "N-DL-136",
-    "kept_qid": "Q41652405",
-    "dropped_qid": "Q138479159"
-  },
-  {
-    "asi_id": "N-UP-L112",
-    "kept_qid": "Q97705483",
-    "dropped_qid": "Q138597876"
-  },
-  {
-    "asi_id": "N-UP-L282",
-    "kept_qid": "Q97705551",
-    "dropped_qid": "Q138678425"
-  },
-  {
-    "asi_id": "N-UP-L349",
-    "kept_qid": "Q97705589",
-    "dropped_qid": "Q138701570"
-  },
-  {
-    "asi_id": "N-UP-L246",
-    "kept_qid": "Q97705675",
-    "dropped_qid": "Q138720570"
-  },
-  {
-    "asi_id": "N-UP-L208",
-    "kept_qid": "Q97705636",
-    "dropped_qid": "Q138720602"
-  },
-  {
-    "asi_id": "N-UP-A91",
-    "kept_qid": "Q97815745",
-    "dropped_qid": "Q139540079"
-  },
-  {
-    "asi_id": "N-AP-79",
-    "kept_qid": "Q17350708",
-    "dropped_qid": "Q139679456"
-  },
-  {
-    "asi_id": "N-AP-76",
-    "kept_qid": "Q17350596",
-    "dropped_qid": "Q139679687"
-  },
-  {
-    "asi_id": "N-AP-78",
-    "kept_qid": "Q17350664",
-    "dropped_qid": "Q139679763"
-  },
-  {
-    "asi_id": "N-AP-81",
-    "kept_qid": "Q17351059",
-    "dropped_qid": "Q139691231"
-  },
-  {
-    "asi_id": "N-AP-88",
-    "kept_qid": "Q17986832",
-    "dropped_qid": "Q139691327"
-  },
-  {
-    "asi_id": "N-AP-121",
-    "kept_qid": "Q110348189",
-    "dropped_qid": "Q139695346"
-  },
-  {
-    "asi_id": "N-WB-82",
-    "kept_qid": "Q56244986",
-    "dropped_qid": "Q139771925"
-  },
-  {
-    "asi_id": "N-TN-C55",
-    "kept_qid": "Q1144279",
-    "dropped_qid": "Q97479649"
-  },
-  {
-    "asi_id": "N-UP-L206",
-    "kept_qid": "Q1171865",
-    "dropped_qid": "Q97705634"
+    "asi_id": "N-TN-C49",
+    "kept_qid": "Q1753664",
+    "dropped_qid": "Q65998810"
   },
   {
     "asi_id": "N-TN-C50",
@@ -305,9 +215,104 @@
     "dropped_qid": "Q17053330"
   },
   {
+    "asi_id": "N-TN-C51",
+    "kept_qid": "Q4901753",
+    "dropped_qid": "Q7915405"
+  },
+  {
+    "asi_id": "N-TN-C51",
+    "kept_qid": "Q4901753",
+    "dropped_qid": "Q7915405"
+  },
+  {
+    "asi_id": "N-TN-C51",
+    "kept_qid": "Q4901753",
+    "dropped_qid": "Q7915405"
+  },
+  {
+    "asi_id": "N-TN-C51",
+    "kept_qid": "Q4901753",
+    "dropped_qid": "Q7915405"
+  },
+  {
+    "asi_id": "N-TN-C52",
+    "kept_qid": "Q5269312",
+    "dropped_qid": "Q97479657"
+  },
+  {
+    "asi_id": "N-TN-C53",
+    "kept_qid": "Q97479647",
+    "dropped_qid": "Q97479658"
+  },
+  {
     "asi_id": "N-TN-C54",
     "kept_qid": "Q17062524",
     "dropped_qid": "Q97479648"
+  },
+  {
+    "asi_id": "N-TN-C55",
+    "kept_qid": "Q1144279",
+    "dropped_qid": "Q97479649"
+  },
+  {
+    "asi_id": "N-TN-C56",
+    "kept_qid": "Q5305938",
+    "dropped_qid": "Q97479660"
+  },
+  {
+    "asi_id": "N-TN-T135",
+    "kept_qid": "Q97481041",
+    "dropped_qid": "Q138264388"
+  },
+  {
+    "asi_id": "N-TN-T8",
+    "kept_qid": "Q97479638",
+    "dropped_qid": "Q97481571"
+  },
+  {
+    "asi_id": "N-UP-A91",
+    "kept_qid": "Q97815745",
+    "dropped_qid": "Q139540079"
+  },
+  {
+    "asi_id": "N-UP-L112",
+    "kept_qid": "Q97705483",
+    "dropped_qid": "Q138597876"
+  },
+  {
+    "asi_id": "N-UP-L206",
+    "kept_qid": "Q1171865",
+    "dropped_qid": "Q97705634"
+  },
+  {
+    "asi_id": "N-UP-L208",
+    "kept_qid": "Q97705636",
+    "dropped_qid": "Q138720602"
+  },
+  {
+    "asi_id": "N-UP-L246",
+    "kept_qid": "Q97705675",
+    "dropped_qid": "Q138720570"
+  },
+  {
+    "asi_id": "N-UP-L282",
+    "kept_qid": "Q97705551",
+    "dropped_qid": "Q138678425"
+  },
+  {
+    "asi_id": "N-UP-L293",
+    "kept_qid": "Q1550186",
+    "dropped_qid": "Q97705560"
+  },
+  {
+    "asi_id": "N-UP-L349",
+    "kept_qid": "Q97705589",
+    "dropped_qid": "Q138701570"
+  },
+  {
+    "asi_id": "N-UT-20",
+    "kept_qid": "Q56394675",
+    "dropped_qid": "Q97923250"
   },
   {
     "asi_id": "N-UT-36",
@@ -315,9 +320,24 @@
     "dropped_qid": "Q97923285"
   },
   {
-    "asi_id": "S-TN-47",
-    "kept_qid": "Q7710416",
-    "dropped_qid": "Q83135528"
+    "asi_id": "N-WB-63",
+    "kept_qid": "Q4751442",
+    "dropped_qid": "Q5648088"
+  },
+  {
+    "asi_id": "N-WB-82",
+    "kept_qid": "Q56244986",
+    "dropped_qid": "Q139771925"
+  },
+  {
+    "asi_id": "S-AS-44",
+    "kept_qid": "Q84362645",
+    "dropped_qid": "Q98945985"
+  },
+  {
+    "asi_id": "S-GJ-167",
+    "kept_qid": "Q98871390",
+    "dropped_qid": "Q140248110"
   },
   {
     "asi_id": "S-JK-28",
@@ -325,8 +345,18 @@
     "dropped_qid": "Q97124103"
   },
   {
+    "asi_id": "S-TN-47",
+    "kept_qid": "Q7710416",
+    "dropped_qid": "Q83135528"
+  },
+  {
     "asi_id": "S-TN-7",
     "kept_qid": "Q25553459",
+    "dropped_qid": "Q97144219"
+  },
+  {
+    "asi_id": "S-TN-71",
+    "kept_qid": "Q24289564",
     "dropped_qid": "Q97144219"
   },
   {
@@ -335,23 +365,8 @@
     "dropped_qid": "Q97144567"
   },
   {
-    "asi_id": "S-AS-44",
-    "kept_qid": "Q84362645",
-    "dropped_qid": "Q98945985"
-  },
-  {
     "asi_id": "S-UT-10",
     "kept_qid": "Q97063009",
     "dropped_qid": "Q124018536"
-  },
-  {
-    "asi_id": "S-GJ-167",
-    "kept_qid": "Q98871390",
-    "dropped_qid": "Q140248110"
-  },
-  {
-    "asi_id": "S-TN-71",
-    "kept_qid": "Q24289564",
-    "dropped_qid": "Q97144219"
   }
 ]
