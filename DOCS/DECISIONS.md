@@ -1,1 +1,31 @@
 # Decisions — India Protected Monuments API
+
+## D-LIC — Licence and Duplication Gate (`research/asi-protected-monuments.md`, Re-checked 2026-12-06)
+
+- **Decision:** **`go`** — Ingestion path is **Wikidata P1371** (`CC0-1.0` per `https://www.wikidata.org/wiki/Wikidata:Copyright`), NOT `asi.nic.in` (which requires email permission).
+- **Live re-check (`2026-12-06`):** `SELECT (COUNT(*) AS ?n) WHERE { ?s wdt:P1371 ?id }` returned `7,859` items (threshold `>= 7,000` met). Zero hosted REST APIs found in `public-apis` README or `gh search repos "india monuments api"`.
+
+## D-SPARQL — Query Split & State/UT Resolution (Task 5.2, 2026-12-06)
+
+- **Timeout split:** Running the full transitive `wdt:P131*` path + `GROUP_CONCAT` across all `7,859` items in a single SPARQL request hits Wikidata's 60s server query timeout. `ingest/run.js` splits the base item fetch sequentially via IPv4 (`family: 4`) by `asiId` prefix (`STRSTARTS(?asiId, "N")` -> `4,116` bindings and `"S"` -> `3,949` bindings) and resolves states separately in batches of 150 distinct `locatedIn` QIDs. Verified live `--dry-run`: `items=7789 national=3913 state=3876 unknown=0 with_coordinates=4533 with_state=7785` (`-0.57%` vs `7,834`, within `±5%`; `99.95%` state resolution).
+- **State/UT P31 resolution finding:** Testing live Wikidata ancestry (`wd:Q43086` Aurangabad district -> `wd:Q1165` Bihar; `wd:Q1191` Maharashtra; `wd:Q66743` Puducherry) proved Indian states use **`wd:Q12443800` (`state of India`)** (NOT `wd:Q131541`), while Union Territories use **`wd:Q467745` (`union territory of India`)**. `ingest/query.sparql` and `ingest/run.js` therefore query `VALUES ?st { wd:Q12443800 wd:Q131541 wd:Q467745 }` so both `Q12443800` and `Q467745` resolve cleanly.
+
+## D-DESIGN — Endpoints, Storage & Portal (Task 5.3, 2026-12-06 — Awaiting Owner Input 6)
+
+- **Approval state:** Pending owner design approval (`IDEA-LOG.md` remains `project-created` until Owner Input 6 approves this design).
+
+### Endpoints (`/v1`, CORS `*`, envelope `{ status, count, meta, data }`)
+
+| Method & Path | Params | Behavior |
+|---|---|---|
+| `GET /health` | — | Health check |
+| `GET /v1/monuments` | `state`, `district`, `type` (`national` \| `state`), `q`, `has_coordinates` (`true` \| `false`), `limit` (default `20`, max `100`), `offset` | Search & filter monuments (`400` on invalid `type` or `limit > 100`) |
+| `GET /v1/monuments/nearby` | `lat`, `lon`, `km` (default `10`, max `50`) | Haversine search over monuments with coordinates (`400` on missing/invalid coords or `km > 50`) |
+| `GET /v1/monuments/:asiId` | `:asiId` (e.g. `S-BR-2`) | Exact ASI Monument ID lookup (`404` if not found) |
+| `GET /v1/states` | — | Monument counts per state/UT with `national` / `state` split |
+
+### Storage, Attribution & Portal
+- **Storage:** Committed JSON under `data/monuments.json` (~`7,800` rows, `< 10 MB`, per D5).
+- **Required fields per record:** `wikidata_url`, `wikipedia_url` (when present), and `attribution`: `"Data: Wikidata (CC0), ASI Monument ID P1371. Not the official ASI list."`
+- **Portal pages (`CONVENTIONS.md`):** `/`, `/docs`, `/playground`, `/guides`, `/status`, `/about`, plus an interactive map on `/` using the MapLibre + OpenFreeMap pattern from `api-projects/projects/ev-charging-stations-api/` (plotting monuments with coordinates only).
+- **Owner sign-off:** _Pending owner approval (`Owner input 6`)._
