@@ -12,7 +12,7 @@
 
 ## D-DESIGN — Endpoints, Storage & Portal (Task 5.3, 2026-12-06 — Awaiting Owner Input 6)
 
-- **Approval state:** Pending owner design approval (`IDEA-LOG.md` remains `project-created` until Owner Input 6 approves this design).
+- **Approval state:** **Approved by owner (2026-12-06):** `"Approve both Phase 3 and Phase 5 designs"`. (`IDEA-LOG.md` moved to `design-approved`).
 
 ### Endpoints (`/v1`, CORS `*`, envelope `{ status, count, meta, data }`)
 
@@ -28,4 +28,4 @@
 - **Storage:** Committed JSON under `data/monuments.json` (~`7,800` rows, `< 10 MB`, per D5).
 - **Required fields per record:** `wikidata_url`, `wikipedia_url` (when present), and `attribution`: `"Data: Wikidata (CC0), ASI Monument ID P1371. Not the official ASI list."`
 - **Portal pages (`CONVENTIONS.md`):** `/`, `/docs`, `/playground`, `/guides`, `/status`, `/about`, plus an interactive map on `/` using the MapLibre + OpenFreeMap pattern from `api-projects/projects/ev-charging-stations-api/` (plotting monuments with coordinates only).
-- **Owner sign-off:** _Pending owner approval (`Owner input 6`)._
+- **Owner sign-off:** Approved by owner on `2026-12-06` (`"Approve both Phase 3 and Phase 5 designs"`).
