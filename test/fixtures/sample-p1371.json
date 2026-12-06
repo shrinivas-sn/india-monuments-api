@@ -1,0 +1,137 @@
+{
+  "head" : {
+    "vars" : [ "item", "itemLabel", "asiId", "coord", "locatedIn", "locatedInLabel", "state", "stateLabel", "stateType", "image", "article", "instanceOfLabels" ]
+  },
+  "results" : {
+    "bindings" : [ {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q97119158"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Fort of Daud Khan"
+      },
+      "asiId" : {
+        "type" : "literal",
+        "value" : "S-BR-2"
+      },
+      "coord" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(84.393647222 25.036447222)"
+      },
+      "locatedIn" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q43086"
+      },
+      "locatedInLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Aurangabad district"
+      },
+      "state" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1165"
+      },
+      "stateLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Bihar"
+      },
+      "stateType" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q12443800"
+      },
+      "image" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Eastern%20gate%20of%20the%20fort%20of%20Daud%20Khan%20at%20Daud%20Nagar%20in%20Aurangabad%20district%20in%20the%20state%20of%20Bihar%2C%20India%2007.jpg"
+      },
+      "instanceOfLabels" : {
+        "type" : "literal",
+        "value" : "fort"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q97119159"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Archaeological Site, Kheri, Shahkund"
+      },
+      "asiId" : {
+        "type" : "literal",
+        "value" : "S-BR-3"
+      },
+      "locatedIn" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q49155"
+      },
+      "locatedInLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Bhagalpur district"
+      },
+      "state" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1165"
+      },
+      "stateLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Bihar"
+      },
+      "stateType" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q12443800"
+      },
+      "instanceOfLabels" : {
+        "type" : "literal",
+        "value" : "archaeological site"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q97119157"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Ara House, Maharaja College Compound"
+      },
+      "asiId" : {
+        "type" : "literal",
+        "value" : "S-BR-1"
+      },
+      "locatedIn" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q49153"
+      },
+      "locatedInLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Bhojpur district"
+      },
+      "state" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1165"
+      },
+      "stateLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Bihar"
+      },
+      "stateType" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q12443800"
+      },
+      "instanceOfLabels" : {
+        "type" : "literal",
+        "value" : "house"
+      }
+    } ]
+  }
+}
