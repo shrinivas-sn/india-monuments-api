@@ -4,7 +4,7 @@
   "name": "India Protected Monuments API",
   "one_liner": "Free, keyless REST API over Wikidata's ASI Monument ID (P1371) records by state, district, protection type, and coordinates.",
   "category": "Open Data",
-  "repo": null,
+  "repo": "https://github.com/shrinivas-sn/india-monuments-api",
   "source": {
     "name": "Wikidata (ASI Monument ID, property P1371)",
     "url": "https://www.wikidata.org/wiki/Property:P1371",
@@ -16,7 +16,15 @@
     "Visiting hours or ticket prices"
   ],
   "stack": null,
-  "deploy": { "portal_url": null, "api_base_url": null, "health_path": null, "warmup_path": null },
+  "deploy": {
+    "portal_url": null,
+    "api_base_url": null,
+    "health_path": "/health",
+    "warmup_path": null
+  },
   "routes": [],
-  "submission": { "terms": [], "targets": [] }
+  "submission": {
+    "terms": [],
+    "targets": []
+  }
 }
