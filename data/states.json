@@ -1,0 +1,274 @@
+[
+  {
+    "state": "Karnataka",
+    "state_qid": "Q1185",
+    "total": 1261,
+    "national": 514,
+    "state_protected": 747,
+    "with_coordinates": 283
+  },
+  {
+    "state": "Uttar Pradesh",
+    "state_qid": "Q1498",
+    "total": 1028,
+    "national": 887,
+    "state_protected": 141,
+    "with_coordinates": 424
+  },
+  {
+    "state": "Madhya Pradesh",
+    "state_qid": "Q1188",
+    "total": 841,
+    "national": 316,
+    "state_protected": 525,
+    "with_coordinates": 794
+  },
+  {
+    "state": "Maharashtra",
+    "state_qid": "Q1191",
+    "total": 580,
+    "national": 336,
+    "state_protected": 244,
+    "with_coordinates": 524
+  },
+  {
+    "state": "Gujarat",
+    "state_qid": "Q1061",
+    "total": 564,
+    "national": 203,
+    "state_protected": 361,
+    "with_coordinates": 502
+  },
+  {
+    "state": "Rajasthan",
+    "state_qid": "Q1437",
+    "total": 521,
+    "national": 164,
+    "state_protected": 357,
+    "with_coordinates": 475
+  },
+  {
+    "state": "Tamil Nadu",
+    "state_qid": "Q1445",
+    "total": 487,
+    "national": 406,
+    "state_protected": 81,
+    "with_coordinates": 341
+  },
+  {
+    "state": "Andhra Pradesh",
+    "state_qid": "Q1159",
+    "total": 321,
+    "national": 135,
+    "state_protected": 186,
+    "with_coordinates": 138
+  },
+  {
+    "state": "Telangana",
+    "state_qid": "Q677037",
+    "total": 302,
+    "national": 10,
+    "state_protected": 292,
+    "with_coordinates": 21
+  },
+  {
+    "state": "Odisha",
+    "state_qid": "Q22048",
+    "total": 300,
+    "national": 80,
+    "state_protected": 220,
+    "with_coordinates": 82
+  },
+  {
+    "state": "West Bengal",
+    "state_qid": "Q1356",
+    "total": 251,
+    "national": 145,
+    "state_protected": 106,
+    "with_coordinates": 212
+  },
+  {
+    "state": "National Capital Territory of Delhi",
+    "state_qid": "Q9357528",
+    "total": 160,
+    "national": 160,
+    "state_protected": 0,
+    "with_coordinates": 146
+  },
+  {
+    "state": "Assam",
+    "state_qid": "Q1164",
+    "total": 150,
+    "national": 55,
+    "state_protected": 95,
+    "with_coordinates": 70
+  },
+  {
+    "state": "Punjab",
+    "state_qid": "Q22424",
+    "total": 133,
+    "national": 33,
+    "state_protected": 100,
+    "with_coordinates": 44
+  },
+  {
+    "state": "Kerala",
+    "state_qid": "Q1186",
+    "total": 130,
+    "national": 29,
+    "state_protected": 101,
+    "with_coordinates": 45
+  },
+  {
+    "state": "Haryana",
+    "state_qid": "Q1174",
+    "total": 114,
+    "national": 91,
+    "state_protected": 23,
+    "with_coordinates": 93
+  },
+  {
+    "state": "Chhattisgarh",
+    "state_qid": "Q1168",
+    "total": 104,
+    "national": 46,
+    "state_protected": 58,
+    "with_coordinates": 49
+  },
+  {
+    "state": "Bihar",
+    "state_qid": "Q1165",
+    "total": 100,
+    "national": 70,
+    "state_protected": 30,
+    "with_coordinates": 73
+  },
+  {
+    "state": "Jammu and Kashmir",
+    "state_qid": "Q66278313",
+    "total": 73,
+    "national": 56,
+    "state_protected": 17,
+    "with_coordinates": 36
+  },
+  {
+    "state": "Goa",
+    "state_qid": "Q1171",
+    "total": 72,
+    "national": 21,
+    "state_protected": 51,
+    "with_coordinates": 28
+  },
+  {
+    "state": "Uttarakhand",
+    "state_qid": "Q1499",
+    "total": 61,
+    "national": 40,
+    "state_protected": 21,
+    "with_coordinates": 40
+  },
+  {
+    "state": "Mizoram",
+    "state_qid": "Q1502",
+    "total": 54,
+    "national": 1,
+    "state_protected": 53,
+    "with_coordinates": 2
+  },
+  {
+    "state": "Manipur",
+    "state_qid": "Q1193",
+    "total": 46,
+    "national": 1,
+    "state_protected": 45,
+    "with_coordinates": 1
+  },
+  {
+    "state": "Himachal Pradesh",
+    "state_qid": "Q1177",
+    "total": 45,
+    "national": 40,
+    "state_protected": 5,
+    "with_coordinates": 41
+  },
+  {
+    "state": "Jharkhand",
+    "state_qid": "Q1184",
+    "total": 16,
+    "national": 13,
+    "state_protected": 3,
+    "with_coordinates": 13
+  },
+  {
+    "state": "Ladakh",
+    "state_qid": "Q200667",
+    "total": 16,
+    "national": 16,
+    "state_protected": 0,
+    "with_coordinates": 15
+  },
+  {
+    "state": "Meghalaya",
+    "state_qid": "Q1195",
+    "total": 12,
+    "national": 8,
+    "state_protected": 4,
+    "with_coordinates": 6
+  },
+  {
+    "state": "Dadra and Nagar Haveli and Daman and Diu",
+    "state_qid": "Q77997266",
+    "total": 11,
+    "national": 11,
+    "state_protected": 0,
+    "with_coordinates": 9
+  },
+  {
+    "state": "Arunachal Pradesh",
+    "state_qid": "Q1162",
+    "total": 10,
+    "national": 3,
+    "state_protected": 7,
+    "with_coordinates": 3
+  },
+  {
+    "state": "Tripura",
+    "state_qid": "Q1363",
+    "total": 8,
+    "national": 8,
+    "state_protected": 0,
+    "with_coordinates": 7
+  },
+  {
+    "state": "Puducherry",
+    "state_qid": "Q66743",
+    "total": 7,
+    "national": 7,
+    "state_protected": 0,
+    "with_coordinates": 7
+  },
+  {
+    "state": "Nagaland",
+    "state_qid": "Q1599",
+    "total": 4,
+    "national": 4,
+    "state_protected": 0,
+    "with_coordinates": 4
+  },
+  {
+    "state": "Unspecified",
+    "state_qid": null,
+    "total": 4,
+    "national": 1,
+    "state_protected": 3,
+    "with_coordinates": 1
+  },
+  {
+    "state": "Sikkim",
+    "state_qid": "Q1505",
+    "total": 3,
+    "national": 3,
+    "state_protected": 0,
+    "with_coordinates": 3
+  }
+]

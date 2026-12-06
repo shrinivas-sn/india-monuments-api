@@ -1,12 +1,16 @@
 "use strict";
 
+const crypto = require("node:crypto");
+const fs = require("node:fs");
 const https = require("node:https");
+const path = require("node:path");
 const { parseBinding } = require("./parse.js");
 
 const SPARQL_ENDPOINT = "https://query.wikidata.org/sparql";
 const REPO_URL = "https://github.com/shrinivas-sn/india-monuments-api";
 const USER_AGENT = `india-monuments-api/0.1 (+${REPO_URL})`;
 const RETRY_CODES = new Set([429, 502, 503]);
+const DATA_DIR = path.join(__dirname, "..", "data");
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
@@ -15,10 +19,7 @@ function httpsGetJson(url, headers, timeoutMs = 45000) {
     const req = https.get(url, { headers, family: 4, timeout: timeoutMs }, (res) => {
       const chunks = [];
       res.on("data", (c) => chunks.push(c));
-      res.on("end", () => {
-        const body = Buffer.concat(chunks).toString("utf8");
-        resolve({ status: res.statusCode, body });
-      });
+      res.on("end", () => resolve({ status: res.statusCode, body: Buffer.concat(chunks).toString("utf8") }));
     });
     req.on("timeout", () => req.destroy(new Error(`Request timeout after ${timeoutMs}ms`)));
     req.on("error", reject);
@@ -87,45 +88,122 @@ async function fetchLocationStates(locatedInQids) {
   return stateByLoc;
 }
 
-async function run({ dryRun = false } = {}) {
-  console.log("[run] querying N-prefixed ASI monuments...");
-  const nRes = await fetchSparql(prefixBaseQuery("N"), 3, 30000);
-  console.log(`[run] N bindings=${nRes.results.bindings.length}; querying S-prefixed...`);
-  const sRes = await fetchSparql(prefixBaseQuery("S"), 3, 30000);
-  console.log(`[run] S bindings=${sRes.results.bindings.length}; resolving states...`);
-  const rawBindings = [...nRes.results.bindings, ...sRes.results.bindings];
+function qidNum(qid) {
+  const m = /^Q(\d+)$/i.exec(String(qid || ""));
+  return m ? Number(m[1]) : Number.MAX_SAFE_INTEGER;
+}
 
+function assertCountWithinDropLimit(prevCount, nextCount) {
+  if (prevCount > 0 && nextCount < prevCount * 0.9) {
+    throw new Error(`Monument count drop > 10% (${prevCount} -> ${nextCount}); refusing write`);
+  }
+}
+
+function buildDatasets(bindings, stateMap = new Map(), queryText = "", fetchedAt = new Date().toISOString()) {
   const byAsi = new Map();
+  const duplicates = [];
   let unknownCount = 0;
-  for (const b of rawBindings) {
+
+  for (const b of bindings) {
     const row = parseBinding(b);
     if (!row.asi_id) continue;
     if (row.protection_type === "unknown") unknownCount += 1;
-    if (!byAsi.has(row.asi_id)) byAsi.set(row.asi_id, row);
-  }
 
-  const items = [...byAsi.values()];
-  const locQids = [...new Set(items.map((x) => x.located_in_qid).filter(Boolean))];
-  const stateMap = await fetchLocationStates(locQids);
-  for (const item of items) {
-    if (!item.state && item.located_in_qid && stateMap.has(item.located_in_qid)) {
-      const resolved = stateMap.get(item.located_in_qid);
-      item.state_qid = resolved.state_qid;
-      item.state = resolved.state;
+    if (!row.state && row.located_in_qid && stateMap.has(row.located_in_qid)) {
+      const resolved = stateMap.get(row.located_in_qid);
+      row.state_qid = resolved.state_qid;
+      row.state = resolved.state;
+    }
+
+    if (!byAsi.has(row.asi_id)) {
+      byAsi.set(row.asi_id, row);
+    } else {
+      const existing = byAsi.get(row.asi_id);
+      if (row.qid === existing.qid) {
+        if (!existing.coordinates && row.coordinates) existing.coordinates = row.coordinates;
+        if (!existing.state && row.state) {
+          existing.state = row.state;
+          existing.state_qid = row.state_qid;
+        }
+        continue;
+      }
+      if (qidNum(row.qid) < qidNum(existing.qid)) {
+        duplicates.push({ asi_id: row.asi_id, kept_qid: row.qid, dropped_qid: existing.qid });
+        byAsi.set(row.asi_id, row);
+      } else {
+        duplicates.push({ asi_id: row.asi_id, kept_qid: existing.qid, dropped_qid: row.qid });
+      }
     }
   }
 
+  const items = [...byAsi.values()].sort((a, b) => a.asi_id.localeCompare(b.asi_id));
+  const stateBuckets = new Map();
+  for (const it of items) {
+    const key = it.state || "Unspecified";
+    if (!stateBuckets.has(key)) stateBuckets.set(key, { state: key, state_qid: it.state_qid || null, total: 0, national: 0, state_protected: 0, with_coordinates: 0 });
+    const bucket = stateBuckets.get(key);
+    bucket.total += 1;
+    if (it.protection_type === "national") bucket.national += 1;
+    else if (it.protection_type === "state") bucket.state_protected += 1;
+    if (it.coordinates) bucket.with_coordinates += 1;
+  }
+  const states = [...stateBuckets.values()].sort((a, b) => b.total - a.total || a.state.localeCompare(b.state));
   const national = items.filter((r) => r.protection_type === "national").length;
   const state = items.filter((r) => r.protection_type === "state").length;
   const withCoordinates = items.filter((r) => r.coordinates !== null).length;
-  const withState = items.filter((r) => r.state !== null).length;
+
+  return {
+    items,
+    duplicates,
+    states,
+    meta: {
+      source: "Wikidata (ASI Monument ID, property P1371)",
+      attribution: "Data: Wikidata (CC0), ASI Monument ID P1371. Not the official ASI list.",
+      source_url: "https://www.wikidata.org/wiki/Property:P1371",
+      fetched_at: fetchedAt,
+      query_hash: crypto.createHash("sha256").update(queryText).digest("hex").slice(0, 16),
+      counts: {
+        items: items.length,
+        national,
+        state,
+        unknown: unknownCount,
+        with_coordinates: withCoordinates,
+        with_state: items.filter((r) => r.state !== null).length,
+        duplicates: duplicates.length,
+        states: states.length,
+      },
+    },
+  };
+}
+
+async function run({ dryRun = false, outDir = DATA_DIR } = {}) {
+  const queryPath = path.join(__dirname, "query.sparql");
+  const queryText = fs.existsSync(queryPath) ? fs.readFileSync(queryPath, "utf8") : "";
+  const nRes = await fetchSparql(prefixBaseQuery("N"), 3, 30000);
+  const sRes = await fetchSparql(prefixBaseQuery("S"), 3, 30000);
+  const rawBindings = [...nRes.results.bindings, ...sRes.results.bindings];
+
+  const locQids = [...new Set(rawBindings.map((b) => parseBinding(b).located_in_qid).filter(Boolean))];
+  const stateMap = await fetchLocationStates(locQids);
+  const next = buildDatasets(rawBindings, stateMap, queryText);
+
   console.log(
-    `mode=split-N-S raw_bindings=${rawBindings.length} items=${items.length} national=${national} state=${state} unknown=${unknownCount} with_coordinates=${withCoordinates} with_state=${withState}`
+    `items=${next.meta.counts.items} national=${next.meta.counts.national} state=${next.meta.counts.state} unknown=${next.meta.counts.unknown} with_coordinates=${next.meta.counts.with_coordinates} duplicates=${next.meta.counts.duplicates}`
   );
-  if (!dryRun) {
-    // Full persistence implemented in Task 5.4 after design approval.
+  if (dryRun) return next;
+
+  const metaPath = path.join(outDir, "meta.json");
+  if (fs.existsSync(metaPath)) {
+    const prev = JSON.parse(fs.readFileSync(metaPath, "utf8"));
+    assertCountWithinDropLimit(prev.counts?.items || 0, next.items.length);
   }
-  return { mode: "split-N-S", items, national, state, unknownCount, withCoordinates, withState };
+
+  fs.mkdirSync(outDir, { recursive: true });
+  fs.writeFileSync(path.join(outDir, "monuments.json"), `${JSON.stringify(next.items)}\n`);
+  fs.writeFileSync(path.join(outDir, "states.json"), `${JSON.stringify(next.states, null, 2)}\n`);
+  fs.writeFileSync(path.join(outDir, "duplicates.json"), `${JSON.stringify(next.duplicates, null, 2)}\n`);
+  fs.writeFileSync(metaPath, `${JSON.stringify(next.meta, null, 2)}\n`);
+  return next;
 }
 
 if (require.main === module) {
@@ -136,4 +214,4 @@ if (require.main === module) {
   });
 }
 
-module.exports = { run, fetchSparql, prefixBaseQuery, fetchLocationStates };
+module.exports = { run, buildDatasets, assertCountWithinDropLimit, fetchSparql, prefixBaseQuery, fetchLocationStates };
