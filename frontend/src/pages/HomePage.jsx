@@ -60,7 +60,7 @@ export default function HomePage() {
   return (
     <div className="page-stack">
       <section className="card">
-        <h1>India Protected Monuments API</h1>
+        <h1>India ASI Protected Monuments API</h1>
         <p className="hero-lead">
           Keyless JSON REST API indexing {snapshot.meta.counts.items.toLocaleString('en-IN')} Wikidata ASI Monument ID (P1371) records across {snapshot.meta.counts.states} Indian states and union territories. Wikidata CC0 copy, not the official ASI notification list.
         </p>

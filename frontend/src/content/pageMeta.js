@@ -3,9 +3,9 @@ import { GUIDES } from './guidesData.js';
 
 export const PAGE_META = {
   home: {
-    title: 'India Protected Monuments API | Wikidata ASI P1371',
+    title: 'ASI Protected Monuments List API — India, Free',
     description:
-      `Keyless REST API indexing ${COUNTS.items} Wikidata ASI Monument ID (P1371) records across India by state, district, protection type, and coordinates.`,
+      'Free, keyless API for ASI protected monuments in India: search by state and district, national or state protection, with coordinates and photos.',
   },
   docs: {
     title: 'API Docs | India Protected Monuments API',
