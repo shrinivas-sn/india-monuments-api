@@ -1,0 +1,531 @@
+{
+  "meta": {
+    "attribution": "Data: Wikidata (CC0), ASI Monument ID P1371. Not the official ASI list.",
+    "counts": {
+      "items": 7789,
+      "national": 3913,
+      "state": 3876,
+      "unknown": 0,
+      "with_coordinates": 4532,
+      "with_state": 7785,
+      "duplicates": 71,
+      "states": 34
+    }
+  },
+  "states": [
+    {
+      "state": "Karnataka",
+      "state_qid": "Q1185",
+      "total": 1261,
+      "national": 514,
+      "state_protected": 747,
+      "with_coordinates": 283
+    },
+    {
+      "state": "Uttar Pradesh",
+      "state_qid": "Q1498",
+      "total": 1028,
+      "national": 887,
+      "state_protected": 141,
+      "with_coordinates": 424
+    },
+    {
+      "state": "Madhya Pradesh",
+      "state_qid": "Q1188",
+      "total": 841,
+      "national": 316,
+      "state_protected": 525,
+      "with_coordinates": 794
+    },
+    {
+      "state": "Maharashtra",
+      "state_qid": "Q1191",
+      "total": 580,
+      "national": 336,
+      "state_protected": 244,
+      "with_coordinates": 524
+    },
+    {
+      "state": "Gujarat",
+      "state_qid": "Q1061",
+      "total": 564,
+      "national": 203,
+      "state_protected": 361,
+      "with_coordinates": 502
+    },
+    {
+      "state": "Rajasthan",
+      "state_qid": "Q1437",
+      "total": 521,
+      "national": 164,
+      "state_protected": 357,
+      "with_coordinates": 475
+    },
+    {
+      "state": "Tamil Nadu",
+      "state_qid": "Q1445",
+      "total": 487,
+      "national": 406,
+      "state_protected": 81,
+      "with_coordinates": 341
+    },
+    {
+      "state": "Andhra Pradesh",
+      "state_qid": "Q1159",
+      "total": 321,
+      "national": 135,
+      "state_protected": 186,
+      "with_coordinates": 138
+    },
+    {
+      "state": "Telangana",
+      "state_qid": "Q677037",
+      "total": 302,
+      "national": 10,
+      "state_protected": 292,
+      "with_coordinates": 21
+    },
+    {
+      "state": "Odisha",
+      "state_qid": "Q22048",
+      "total": 300,
+      "national": 80,
+      "state_protected": 220,
+      "with_coordinates": 82
+    },
+    {
+      "state": "West Bengal",
+      "state_qid": "Q1356",
+      "total": 251,
+      "national": 145,
+      "state_protected": 106,
+      "with_coordinates": 212
+    },
+    {
+      "state": "National Capital Territory of Delhi",
+      "state_qid": "Q9357528",
+      "total": 160,
+      "national": 160,
+      "state_protected": 0,
+      "with_coordinates": 146
+    },
+    {
+      "state": "Assam",
+      "state_qid": "Q1164",
+      "total": 150,
+      "national": 55,
+      "state_protected": 95,
+      "with_coordinates": 70
+    },
+    {
+      "state": "Punjab",
+      "state_qid": "Q22424",
+      "total": 133,
+      "national": 33,
+      "state_protected": 100,
+      "with_coordinates": 44
+    },
+    {
+      "state": "Kerala",
+      "state_qid": "Q1186",
+      "total": 130,
+      "national": 29,
+      "state_protected": 101,
+      "with_coordinates": 45
+    },
+    {
+      "state": "Haryana",
+      "state_qid": "Q1174",
+      "total": 114,
+      "national": 91,
+      "state_protected": 23,
+      "with_coordinates": 93
+    },
+    {
+      "state": "Chhattisgarh",
+      "state_qid": "Q1168",
+      "total": 104,
+      "national": 46,
+      "state_protected": 58,
+      "with_coordinates": 49
+    },
+    {
+      "state": "Bihar",
+      "state_qid": "Q1165",
+      "total": 100,
+      "national": 70,
+      "state_protected": 30,
+      "with_coordinates": 73
+    },
+    {
+      "state": "Jammu and Kashmir",
+      "state_qid": "Q66278313",
+      "total": 73,
+      "national": 56,
+      "state_protected": 17,
+      "with_coordinates": 36
+    },
+    {
+      "state": "Goa",
+      "state_qid": "Q1171",
+      "total": 72,
+      "national": 21,
+      "state_protected": 51,
+      "with_coordinates": 28
+    },
+    {
+      "state": "Uttarakhand",
+      "state_qid": "Q1499",
+      "total": 61,
+      "national": 40,
+      "state_protected": 21,
+      "with_coordinates": 40
+    },
+    {
+      "state": "Mizoram",
+      "state_qid": "Q1502",
+      "total": 54,
+      "national": 1,
+      "state_protected": 53,
+      "with_coordinates": 2
+    },
+    {
+      "state": "Manipur",
+      "state_qid": "Q1193",
+      "total": 46,
+      "national": 1,
+      "state_protected": 45,
+      "with_coordinates": 1
+    },
+    {
+      "state": "Himachal Pradesh",
+      "state_qid": "Q1177",
+      "total": 45,
+      "national": 40,
+      "state_protected": 5,
+      "with_coordinates": 41
+    },
+    {
+      "state": "Jharkhand",
+      "state_qid": "Q1184",
+      "total": 16,
+      "national": 13,
+      "state_protected": 3,
+      "with_coordinates": 13
+    },
+    {
+      "state": "Ladakh",
+      "state_qid": "Q200667",
+      "total": 16,
+      "national": 16,
+      "state_protected": 0,
+      "with_coordinates": 15
+    },
+    {
+      "state": "Meghalaya",
+      "state_qid": "Q1195",
+      "total": 12,
+      "national": 8,
+      "state_protected": 4,
+      "with_coordinates": 6
+    },
+    {
+      "state": "Dadra and Nagar Haveli and Daman and Diu",
+      "state_qid": "Q77997266",
+      "total": 11,
+      "national": 11,
+      "state_protected": 0,
+      "with_coordinates": 9
+    },
+    {
+      "state": "Arunachal Pradesh",
+      "state_qid": "Q1162",
+      "total": 10,
+      "national": 3,
+      "state_protected": 7,
+      "with_coordinates": 3
+    },
+    {
+      "state": "Tripura",
+      "state_qid": "Q1363",
+      "total": 8,
+      "national": 8,
+      "state_protected": 0,
+      "with_coordinates": 7
+    },
+    {
+      "state": "Puducherry",
+      "state_qid": "Q66743",
+      "total": 7,
+      "national": 7,
+      "state_protected": 0,
+      "with_coordinates": 7
+    },
+    {
+      "state": "Nagaland",
+      "state_qid": "Q1599",
+      "total": 4,
+      "national": 4,
+      "state_protected": 0,
+      "with_coordinates": 4
+    },
+    {
+      "state": "Unspecified",
+      "state_qid": null,
+      "total": 4,
+      "national": 1,
+      "state_protected": 3,
+      "with_coordinates": 1
+    },
+    {
+      "state": "Sikkim",
+      "state_qid": "Q1505",
+      "total": 3,
+      "national": 3,
+      "state_protected": 0,
+      "with_coordinates": 3
+    }
+  ],
+  "sample_monuments": [
+    {
+      "asi_id": "N-AP-1",
+      "name": "Gooty Fort",
+      "protection_type": "national",
+      "state": "Andhra Pradesh",
+      "located_in": "Gooty mandal",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gooty%20Fort.JPG",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q15698570",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Gooty_Fort"
+    },
+    {
+      "asi_id": "N-AP-10",
+      "name": "Madaksira hill fort",
+      "protection_type": "national",
+      "state": "Andhra Pradesh",
+      "located_in": "Madakasira mandal",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/MadakasiraFort-Top-View.jpg",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q17278417",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Madakasira_Fort"
+    },
+    {
+      "asi_id": "N-AP-100",
+      "name": "Konda Reddy Fort",
+      "protection_type": "national",
+      "state": "Andhra Pradesh",
+      "located_in": "Kurnool district",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Konda%20Reddy%20Fort%20%2870000%29.jpg",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q17986877",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Konda_Reddy_Fort"
+    },
+    {
+      "asi_id": "N-AP-101",
+      "name": "Abdul Wahab Khan's Tomb",
+      "protection_type": "national",
+      "state": "Andhra Pradesh",
+      "located_in": "Kurnool district",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gole%20gummaj.jpg",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q17986872",
+      "wikipedia_url": null
+    },
+    {
+      "asi_id": "N-AP-105",
+      "name": "Yaganti Caves",
+      "protection_type": "national",
+      "state": "Andhra Pradesh",
+      "located_in": "Nandyal district",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Yaganti%20caves.jpg",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q17986887",
+      "wikipedia_url": null
+    },
+    {
+      "asi_id": "N-AP-106",
+      "name": "Yaganti Temple",
+      "protection_type": "national",
+      "state": "Andhra Pradesh",
+      "located_in": "Nandyal district",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Yaganti%20Gopuram.JPG",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q8046685",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Yaganti_temple"
+    },
+    {
+      "asi_id": "N-AP-108",
+      "name": "Bhairavakonda Caves",
+      "protection_type": "national",
+      "state": "Andhra Pradesh",
+      "located_in": "Prakasam district",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/7th%20to%208th%20century%20Bhairavakona%20rock%20cut%20cave%20temples%2C%20Ambavaram%20Nallamala%20Hills%2C%20Andhra%20Pradesh%20-%202.jpg",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q18171028",
+      "wikipedia_url": null
+    },
+    {
+      "asi_id": "N-AP-109",
+      "name": "Motupalle Chola temple",
+      "protection_type": "national",
+      "state": "Andhra Pradesh",
+      "located_in": "Prakasam district",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/MOTUPALLI%20TEMPLE%2001.jpg",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q18171029",
+      "wikipedia_url": null
+    },
+    {
+      "asi_id": "N-AP-116",
+      "name": "Udayagiri Fort",
+      "protection_type": "national",
+      "state": "Andhra Pradesh",
+      "located_in": "Udayagiri",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Udayagiri%20Fort%20%2816%29.jpg",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q18170624",
+      "wikipedia_url": null
+    },
+    {
+      "asi_id": "N-AP-118",
+      "name": "Sri Ranganathaswamy Temple",
+      "protection_type": "national",
+      "state": "Andhra Pradesh",
+      "located_in": "Sri Potti Sri Ramulu Nellore district",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sri%20Ranganathaswamy%20Temple%2C%20Galigopuram%2C%20Nellore%20%287%29.jpg",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q7586229",
+      "wikipedia_url": null
+    },
+    {
+      "asi_id": "N-AP-120",
+      "name": "Sri Somesvara temple",
+      "protection_type": "national",
+      "state": "Andhra Pradesh",
+      "located_in": "Srikakulam district",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sri%20Somesvara%20temple.jpg",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q18171038",
+      "wikipedia_url": null
+    },
+    {
+      "asi_id": "N-AP-122",
+      "name": "Srimukhalingeswara Temple",
+      "protection_type": "national",
+      "state": "Andhra Pradesh",
+      "located_in": "Srikakulam district",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mukhalingeshwara%20temple%20%2C%20srimukhalingam%20srikakulam.jpg",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q18171041",
+      "wikipedia_url": null
+    },
+    {
+      "asi_id": "N-AP-123",
+      "name": "Salihundam Buddhist site",
+      "protection_type": "national",
+      "state": "Andhra Pradesh",
+      "located_in": "Srikakulam district",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Salihundam%20Historic%20Buddhist%20Remains%204%20by%20GPuvvada%202010.jpg",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q18171046",
+      "wikipedia_url": null
+    },
+    {
+      "asi_id": "N-AP-124",
+      "name": "Salihundam Hill Chaitya and stupas",
+      "protection_type": "national",
+      "state": "Andhra Pradesh",
+      "located_in": "Srikakulam district",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Salihundam%20Historic%20Buddhist%20Remains%206%20by%20GPuvvada%202010.jpg",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q18171049",
+      "wikipedia_url": null
+    },
+    {
+      "asi_id": "N-AP-125",
+      "name": "Kotturu Dhanadibbalu",
+      "protection_type": "national",
+      "state": "Andhra Pradesh",
+      "located_in": "Anakapalli district",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Buddhist%20Stupa%20at%20Kotturu.jpg",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q6434370",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Kotturu_Dhanadibbalu"
+    },
+    {
+      "asi_id": "N-AP-126",
+      "name": "Bojjannakonda",
+      "protection_type": "national",
+      "state": "Andhra Pradesh",
+      "located_in": "Visakhapatnam district",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bojjannakonda%20%28%E0%B0%AC%E0%B1%8A%E0%B0%9C%E0%B1%8D%E0%B0%9C%E0%B0%A8%E0%B1%8D%E0%B0%A8%E0%B0%95%E0%B1%8A%E0%B0%82%E0%B0%A1%29.JPG",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q4938681",
+      "wikipedia_url": null
+    },
+    {
+      "asi_id": "N-AP-127",
+      "name": "Durga Bhairavakonda",
+      "protection_type": "national",
+      "state": "Andhra Pradesh",
+      "located_in": "Vizianagaram district",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Buddhist%20brick%20temple.jpg",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q18171065",
+      "wikipedia_url": null
+    },
+    {
+      "asi_id": "N-AP-128",
+      "name": "Gurubhaktulakonda ruined Buddhist monastery",
+      "protection_type": "national",
+      "state": "Andhra Pradesh",
+      "located_in": "Vizianagaram district",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gurubhaktulakonda%20Buddhist%20Monastery%20Remnants%20at%20Ramatheertham.jpg",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q18171066",
+      "wikipedia_url": null
+    },
+    {
+      "asi_id": "N-AP-129",
+      "name": "Dibbesvarasvamipur Temple",
+      "protection_type": "national",
+      "state": "Andhra Pradesh",
+      "located_in": "Vizianagaram district",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dibbalingeswara%20Temple%20at%20Saripalli%2001.JPG",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q18171067",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Dibbesvara_Temple"
+    },
+    {
+      "asi_id": "N-AP-132",
+      "name": "Guntupalli Group of Buddhist Monuments",
+      "protection_type": "national",
+      "state": "Andhra Pradesh",
+      "located_in": "Kamavarapukota mandal",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Stone%20built%20Stupa%20and%20Large%20group%20of%20stupas.JPG",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q16924560",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Guntupalle_Buddhist_Caves"
+    },
+    {
+      "asi_id": "N-AP-133",
+      "name": "Dhammalingesvarasvami Hill caves",
+      "protection_type": "national",
+      "state": "Andhra Pradesh",
+      "located_in": "West Godavari district",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Caves%20on%20Dhammalingesvarasvami%20Hill%2001.JPG",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q18176232",
+      "wikipedia_url": null
+    },
+    {
+      "asi_id": "N-AP-14",
+      "name": "Sitatirtham stepped well",
+      "protection_type": "national",
+      "state": "Andhra Pradesh",
+      "located_in": "Penukonda mandal",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sitatirtham%20stepped%20well.JPG",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q17280931",
+      "wikipedia_url": null
+    },
+    {
+      "asi_id": "N-AP-17",
+      "name": "Penukonda Fort",
+      "protection_type": "national",
+      "state": "Andhra Pradesh",
+      "located_in": "Penukonda mandal",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Penukonda%20fort.JPG",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q17280932",
+      "wikipedia_url": null
+    },
+    {
+      "asi_id": "N-AP-19",
+      "name": "Ratnagiri Fort",
+      "protection_type": "national",
+      "state": "Andhra Pradesh",
+      "located_in": "Sri Sathya Sai district",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ratnagiri%20Hill%20Fort%20Penukonda%20Anantapuram%20Main%20Entrance.jpg",
+      "wikidata_url": "https://www.wikidata.org/wiki/Q113560234",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Ratnagiri_Fort,_Andhra_Pradesh"
+    }
+  ]
+}

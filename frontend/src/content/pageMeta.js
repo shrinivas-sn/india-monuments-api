@@ -12,6 +12,11 @@ export const PAGE_META = {
     description:
       'Endpoint reference for filtering monuments, Haversine nearby radius search, state summaries, and OpenAPI 3.1 specification.',
   },
+  asiMonumentsList: {
+    title: 'ASI Protected Monuments List — State Wise, India',
+    description:
+      'State-wise list of ASI protected monuments in India from Wikidata ASI Monument ID records, national and state protected, with photos.',
+  },
   playground: {
     title: 'API Playground | India Protected Monuments API',
     description:
@@ -42,6 +47,7 @@ export const PAGE_META = {
 export function metaForPath(pathname) {
   if (pathname === '/') return PAGE_META.home;
   if (pathname === '/docs') return PAGE_META.docs;
+  if (pathname === '/asi-monuments-list') return PAGE_META.asiMonumentsList;
   if (pathname === '/playground') return PAGE_META.playground;
   if (pathname === '/guides') return PAGE_META.guides;
   if (pathname === '/status') return PAGE_META.status;

@@ -15,6 +15,7 @@ test('SSR renders every public route and 404 without errors', async () => {
 
   for (const route of [
     '/',
+    '/asi-monuments-list',
     '/docs',
     '/playground',
     '/guides',
@@ -25,6 +26,9 @@ test('SSR renders every public route and 404 without errors', async () => {
     const html = render(route, 'https://india-monuments-api.vercel.app');
     assert.ok(html.includes('<h1>'), `${route} missing <h1>`);
     assert.ok(html.includes('India Protected Monuments API'), `${route} missing brand header`);
+    if (route === '/asi-monuments-list') {
+      assert.ok(html.includes('ASI protected monuments list, state wise'), '/asi-monuments-list missing H1');
+    }
   }
 
   const notFound = render('/nonexistent-route', 'https://india-monuments-api.vercel.app');
