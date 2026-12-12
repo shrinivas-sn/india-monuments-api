@@ -61,6 +61,17 @@ function buildHeadTags(siteUrl, route, meta, isNotFound) {
   const desc = escapeHtml(meta.description);
   const robots = isNotFound ? 'noindex, follow' : 'index, follow';
   const jsonLd = JSON.stringify(buildJsonLd(siteUrl, route, meta)).replace(/</g, '\\u003c');
+  const websiteLd =
+    route === '/' && !isNotFound
+      ? JSON.stringify({
+          '@context': 'https://schema.org',
+          '@type': 'WebSite',
+          '@id': `${siteUrl}/#website`,
+          url: siteUrl,
+          name: SITE_NAME,
+          publisher: PERSON_REF,
+        }).replace(/</g, '\\u003c')
+      : null;
 
   return [
     `<title>${title}</title>`,
@@ -77,6 +88,7 @@ function buildHeadTags(siteUrl, route, meta, isNotFound) {
     `<meta name="twitter:description" content="${desc}" />`,
     `<meta name="twitter:image" content="${ogImage}" />`,
     `<script type="application/ld+json">${jsonLd}</script>`,
+    ...(websiteLd ? [`<script type="application/ld+json">${websiteLd}</script>`] : []),
   ].join('\n    ');
 }
 
