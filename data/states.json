@@ -56,20 +56,20 @@
     "with_coordinates": 341
   },
   {
+    "state": "Telangana",
+    "state_qid": "Q677037",
+    "total": 328,
+    "national": 10,
+    "state_protected": 318,
+    "with_coordinates": 66
+  },
+  {
     "state": "Andhra Pradesh",
     "state_qid": "Q1159",
     "total": 321,
     "national": 135,
     "state_protected": 186,
     "with_coordinates": 138
-  },
-  {
-    "state": "Telangana",
-    "state_qid": "Q677037",
-    "total": 302,
-    "national": 10,
-    "state_protected": 292,
-    "with_coordinates": 21
   },
   {
     "state": "Odisha",
