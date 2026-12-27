@@ -102,7 +102,7 @@ function createApp(options = {}) {
 
   v1.get('/monuments', (req, res) => {
     const result = service.getMonuments(req.query);
-    res.setHeader('Cache-Control', 'public, max-age=0, s-maxage=3600');
+    res.setHeader('Cache-Control', 'public, max-age=0, s-maxage=86400, stale-while-revalidate=604800, stale-if-error=604800');
     sendOk(res, result.items, {
       count: result.items.length,
       total_matched: result.totalMatched,
@@ -113,7 +113,7 @@ function createApp(options = {}) {
   // Register /nearby before /:asiId so 'nearby' is never parsed as an ASI ID.
   v1.get('/monuments/nearby', (req, res) => {
     const result = service.getNearby(req.query);
-    res.setHeader('Cache-Control', 'public, max-age=0, s-maxage=3600');
+    res.setHeader('Cache-Control', 'public, max-age=0, s-maxage=86400, stale-while-revalidate=604800, stale-if-error=604800');
     sendOk(res, result.items, {
       count: result.items.length,
       total_matched: result.totalMatched,
@@ -123,13 +123,13 @@ function createApp(options = {}) {
 
   v1.get('/monuments/:asiId', (req, res) => {
     const item = service.getMonumentById(req.params.asiId);
-    res.setHeader('Cache-Control', 'public, max-age=0, s-maxage=3600');
+    res.setHeader('Cache-Control', 'public, max-age=0, s-maxage=86400, stale-while-revalidate=604800, stale-if-error=604800');
     sendOk(res, item, { count: 1 });
   });
 
   v1.get('/states', (req, res) => {
     const states = service.getStates();
-    res.setHeader('Cache-Control', 'public, max-age=0, s-maxage=3600');
+    res.setHeader('Cache-Control', 'public, max-age=0, s-maxage=86400, stale-while-revalidate=604800, stale-if-error=604800');
     sendOk(res, states, { count: states.length });
   });
 
