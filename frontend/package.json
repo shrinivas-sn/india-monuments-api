@@ -15,13 +15,13 @@
   },
   "dependencies": {
     "india-monuments-api": "file:..",
-    "maplibre-gl": "^4.7.1",
+    "maplibre-gl": "^5.24.1",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
-    "react-router-dom": "^6.28.0"
+    "react-router-dom": "^7.18.5"
   },
   "devDependencies": {
     "@vitejs/plugin-react": "^4.3.4",
-    "vite": "^5.4.11"
+    "vite": "^6.4.6"
   }
 }
