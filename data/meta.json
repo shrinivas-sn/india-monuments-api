@@ -2,16 +2,16 @@
   "source": "Wikidata (ASI Monument ID, property P1371)",
   "attribution": "Data: Wikidata (CC0), ASI Monument ID P1371. Not the official ASI list.",
   "source_url": "https://www.wikidata.org/wiki/Property:P1371",
-  "fetched_at": "2026-12-21T09:39:30.778Z",
+  "fetched_at": "2026-12-28T10:21:19.619Z",
   "query_hash": "401c4e60eb9661b9",
   "counts": {
-    "items": 7816,
+    "items": 7829,
     "national": 3913,
-    "state": 3903,
+    "state": 3916,
     "unknown": 0,
-    "with_coordinates": 4603,
-    "with_state": 7812,
-    "duplicates": 74,
+    "with_coordinates": 4634,
+    "with_state": 7825,
+    "duplicates": 71,
     "states": 34
   }
 }
