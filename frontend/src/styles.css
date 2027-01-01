@@ -650,3 +650,12 @@ table.data-table th {
     grid-template-columns: 1fr;
   }
 }
+
+/* The state-wise list filters match the fields on the other pages. */
+.filter-bar label { display: flex; flex-direction: column; gap: 4px; max-width: 100%; font-size: 0.84rem; font-weight: 600; color: var(--ink-muted); }
+.filter-bar select,
+.filter-bar input {
+  max-width: 100%; min-height: 44px; padding: 8px 10px; border: 1px solid var(--border); border-radius: 7px;
+  background: var(--surface); color: var(--ink); font-family: var(--sans); font-size: 0.95rem;
+}
+.filter-bar button { align-self: flex-end; min-height: 44px; }
