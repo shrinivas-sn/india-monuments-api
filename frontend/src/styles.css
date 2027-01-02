@@ -659,3 +659,11 @@ table.data-table th {
   background: var(--surface); color: var(--ink); font-family: var(--sans); font-size: 0.95rem;
 }
 .filter-bar button { align-self: flex-end; min-height: 44px; }
+
+.table-wrap { overflow-x: auto; max-width: 100%; }
+
+/* Tap targets of at least 24px on phones (WCAG 2.2). :where keeps utility classes in charge. */
+@media (max-width: 640px) {
+  :where(button, select, input:not([type='checkbox'], [type='radio']), nav a, header a) { min-height: 24px; }
+  :where(nav a, header a) { display: inline-flex; align-items: center; }
+}
